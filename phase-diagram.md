@@ -21,7 +21,7 @@ The position can be controlled with funscripts.
 
 # Technical details
 
-The position is expressed in the coordinates alpha and beta. Alpha is 
-towards the neutral electrode, beta is perpendicular, with the positive to the left. The 
-center is (0, 0). Only values inside the circle are valid. See the details tab in the
-software for the precise translation of position to audio.
+The position is expressed in the coordinates alpha and beta. 
+The center is (0, 0). Alpha is towards the neutral electrode, beta is perpendicular, 
+with the positive to the left. Only values inside the circle are valid. 
+See the details tab in the software for the precise translation of position to audio.
