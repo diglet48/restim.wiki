@@ -1,11 +1,11 @@
 # Basics
 
-* [Phase diagram](phase-diagram.md)
-* [MultiFunPlayer setup](mfp-setup.md)
-* [Help with calibration](help-with-calibration.md)
+* [[Phase diagram|phase-diagram]]
+* [[MultiFunPlayer setup|mfp-setup]]
+* [[Help with calibration|help-with-calibration]]
 
 
 # Research notes
 
-* [Hardware calibration](hardware-calibration.md)  
-* [Frequency modulation](frequency-modulation.md)  
+* [[Hardware calibration|hardware-calibration]]
+* [[Frequency modulation|frequency-modulation]] 
