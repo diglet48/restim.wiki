@@ -2,18 +2,18 @@
 
 The phase diagram is used as a 2D representation of the generated signal:
 
-![phase diagram](images/phase diagram.png)
+![phase diagram](images/phase-diagram.png)
 
 A position in the phase diagram represents one particular sensation:
 
 
 | position                                              | effect                                                                 | 
 |-------------------------------------------------------|------------------------------------------------------------------------|
-| ![phase diagram](images/phase diagram at neutral.png) | Strong sensation in neutral electrode, weak sensation other electrodes |
-| ![phase diagram](images/phase diagram at right.png)   | Strong sensation in right electrode                                    |
-| ![phase diagram](images/phase diagram at left.png)    | Strong sensation in left electrode                                     |
-| ![phase diagram](images/phase diagram at center.png)  | Strong sensation in all electrodes                                     |         
-| ![phase diagram](images/phase diagram arbitrary.png)  | Strong sensation in neutral and left electrodes, weak right            |
+| ![phase diagram](images/phase-diagram-at-neutral.png) | Strong sensation in neutral electrode, weak sensation other electrodes |
+| ![phase diagram](images/phase-diagram-at-right.png)   | Strong sensation in right electrode                                    |
+| ![phase diagram](images/phase-diagram-at-left.png)    | Strong sensation in left electrode                                     |
+| ![phase diagram](images/phase-diagram-at-center.png)  | Strong sensation in all electrodes                                     |         
+| ![phase diagram](images/phase-diagram-arbitrary.png)  | Strong sensation in neutral and left electrodes, weak right            |
 
 The software generates the left and right audio channel based on the position. 
 

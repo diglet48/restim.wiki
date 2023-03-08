@@ -6,7 +6,7 @@ sensation to the head. Restim allows you to modify signals to your tastes.
 
 The main interface offers three controls and is shown below:
 
-![Screenshot of calibration interface](images/calibration screenshot.png)
+![Screenshot of calibration interface](images/calibration-screenshot.png)
 
 Neutral power adjusts the balance of top/bottom. If you feel the sensation in the 
 top / neutral position is too high, reduce this.
