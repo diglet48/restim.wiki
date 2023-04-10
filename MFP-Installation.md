@@ -1,5 +1,5 @@
-# MFP (MultifunPlayer) Installation - Quick Guide for pc users (Microsoft Windows).
-## Install MFP
+# MFP (MultifunPlayer) Installation - Quick Guide for pc users (Microsoft Windows). #
+## Install MFP ##
 1. Make sure you have administrative privileges on your computer.
 2. Browse to the MFP web site: [MultiFunPlayer (MFP)](https://github.com/Yoooi0/MultiFunPlayer) .
 3. Click on the latest release.
