@@ -20,6 +20,16 @@ Note: Free software comes with a cost.  The user (you) must be a creative proble
 Restim automatically starts a websocket server on startup. To connect with MultiFunPlayer, 
 add a new websocket output with address `ws://localhost:12346/`
 
+## Add restim as a device ##
+1. Click on the Settings Icon (Gear) on the top menu bar.
+2. Click "Device" from the pop-up menu.
+3. On the Selected Device line, click on the Clone Selected button.
+
+![MFP devices](https://user-images.githubusercontent.com/103541409/231043161-6e5bddc0-47d9-4d6a-bbca-4d4e8d7aa0e6.jpg)
+
+4. Change the cloned device name to restim, and click the green check button.
+
+
 Restim requires 2D coordination data, `xxx.alpha.funscript` and `xxx.beta.funscript`.
 MultiFunPlayer can load these files automatically, use this device setup:
 
