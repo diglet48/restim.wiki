@@ -1,10 +1,10 @@
 ## MultiFunPlayer (MFP) setup  ##
 
-[[MFP Installation Guide | MFP-Installation]]
+[[MFP Installation Guide | mfp-installation]]
 
 ## Selecting video codec(s) ##
 
-[[Installing Video Codecs | Installing-Video-Codecs]]
+[[Installing Video Codecs | installing-video-codecs]]
 
 To install a video codec (player), click on the + button at the top right corner of the GUI and select a codec.
 
