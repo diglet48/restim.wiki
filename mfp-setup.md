@@ -15,7 +15,8 @@ Use the similar steps / strategies as described in the MFP Installation Guide li
 5. Run the MPV.exe file
 Note: Free software comes with a cost.  The user (you) must be a creative problem solver.  The MVP program files are compressed in a .7z format.  If you don't know how to unzip these files, then Google "how do I unzip .7z files?".  Answer: Use the free 7-Zip File Manager program.  So, download and install 7-Zip, and use it to unzip the MVP program package.  
 
-## Restun Websocket ##
+## Restim Websocket ##
+
 Restim automatically starts a websocket server on startup. To connect with MultiFunPlayer, 
 add a new websocket output with address `ws://localhost:12346/`
 
