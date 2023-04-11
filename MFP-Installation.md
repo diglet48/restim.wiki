@@ -1,5 +1,5 @@
 # MFP (MultifunPlayer) Installation #
-Quick Guide for pc users (Microsoft Windows)
+## Quick Guide for pc users (Microsoft Windows) ##
 "MultiFunPlayer is a simple app to synchronize your devices (e.g. [OSR](https://www.patreon.com/tempestvr) or [buttplug.io](https://buttplug.io/) supported devices) with any video using funscripts. Supported video players are [DeoVR](https://deovr.com/), [MPV](https://mpv.io/), [MPC-HC/BE](https://github.com/clsid2/mpc-hc), [HereSphere](https://store.steampowered.com/app/1234730/HereSphere/) and [Whirligig](http://whirligig.xyz/). The player's main feature is the ability to play multiple funscripts at the same time, allowing for greater movement fidelity." (from the MultiFunPlayer github site).  With respect to restim, MFP:
 1. Loads video (with audio) files.
 2. Loads their associated funscript files.
