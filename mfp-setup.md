@@ -35,9 +35,15 @@ Note: In order to load the funscript files, you must select a video file for the
 Note: In a pinch, you can also load 1d funscripts and use MFP to generate the second axis automatically. 
 
 ## Restim Websocket ##
-
 Restim automatically starts a websocket server on startup. To connect with MultiFunPlayer, 
 add a new websocket output with address `ws://localhost:12346/`
+Note: The restim program must be up and running for MFP to connect to restim.
+1. Click on the + at the bottom of the MFP GUI.
+2. Select WebSocket from the pop-up menu.
+3. Replace the default websocket address with 'ws://localhost:12346/`
+4. Click the Connect arrow icon (>)
+
+
 
 
 
