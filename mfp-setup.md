@@ -51,8 +51,8 @@ Note: The restim program must be up and running for MFP to connect to restim.
 ## Starting Video and funscripts playing through restim ##
 
 Once you have completed the restim calibration and are satisfied with your individual settings:
-1. Click on the green MFP Play (>)  button at the top of the GUI and enjoy!
-Note: Feel free to tweak / adjust the restim calibrations as needed or desired.  This can be done on the fly while the video and estim signals are playing.  Just be careful not to overdrive the settings.
+* Click on the green MFP Play (>)  button at the top of the GUI and enjoy!
+*Note: Feel free to tweak / adjust the restim calibrations as needed or desired.  This can be done on the fly while the video and estim signals are playing.  Just be careful not to overdrive the settings.
 
 
 
