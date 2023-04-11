@@ -30,7 +30,7 @@ MultiFunPlayer can load these files automatically, use this device setup:
 * Note 2: In order to load the funscript files, you must select a video file for the codec to play.  For the MVP codec, simply drag and drop a video file on the MVP player window.  MFP defaults to the video folder to locate the corresponding funscript files.
 1. Select (click) the L0 axis icon.
 2. On the Axis line, click the file icon (first on the left).
-3. Click Load from the pop-up menu.
+3. Click Load icon from the pop-up menu.
 4. Browse to the alpha funscript file and select.
 5. Select the L1 axis icon, and repeat steps 2 - 4.
 
