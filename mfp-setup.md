@@ -27,7 +27,7 @@ MultiFunPlayer can load these files automatically, use this device setup:
 ## Load L0 and L1 funscript files ##
 * Note 1: Restim requires 2D coordination data, `xxx.alpha.funscript` and `xxx.beta.funscript`.
 * The restim program can convert 1D funscript files to 2D coordinated data.
-* [[Funscript Convesion | Funscript-Convesion-1D-to-2D]]
+* [[Funscript Conversion | Funscript-Conversion]]
 * Note 2: In order to load the funscript files, you must select a video file for the codec to play.  For the MVP codec, simply drag and drop a video file on the MVP player.  MFP defaults to the video folder to locate the corresponding funscript files.
 1. Select (click) the L0 axis icon.
 2. On the Axis line, click the file icon (first on the left).
