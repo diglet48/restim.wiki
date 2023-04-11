@@ -2,7 +2,10 @@
 
 [[MFP Installation Guide | MFP-Installation]]
 
-## Installing video codec(s) ##
+## Selecting video codec(s) ##
+
+[[MFP Installing Video Codecs | Installing-Video-Codecs]]
+
 To install a video codec (player), click on the + button at the top right corner of the GUI and select a codec.
 
 ![MFP codecs](https://user-images.githubusercontent.com/103541409/231035798-0facd672-2504-4358-b7ec-debf0d229926.jpg)
