@@ -1,7 +1,10 @@
 # MultiFunPlayer (MFP) setup
 
-## MFP Installation Guide  ##
 [[MFP Installation Guide | MFP-Installation]]
+
+## Installing video codec(s) ##
+To install a video codec (player), click on the + button at the top right corner of the GUI.
+
 
 Restim automatically starts a websocket server on startup. To connect with MultiFunPlayer, 
 add a new websocket output with address `ws://localhost:12346/`
