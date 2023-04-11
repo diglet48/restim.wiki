@@ -32,7 +32,8 @@ MultiFunPlayer can load these files automatically, use this device setup:
 2. On the Axis line, click the file icon (first on the left).
 3. Click Load icon from the pop-up menu.
 4. Browse to the alpha funscript file and select.
-5. Select the L1 axis icon, and repeat steps 2 - 4.
+5. Select the L1 axis icon, and repeat steps 2 - 3.
+6. Browse to the beta funscript file and select.
 
 Note: In a pinch, you can also load 1d funscripts and use MFP to generate the second axis automatically. 
 
