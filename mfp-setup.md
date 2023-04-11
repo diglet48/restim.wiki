@@ -40,9 +40,18 @@ add a new websocket output with address `ws://localhost:12346/`
 Note: The restim program must be up and running for MFP to connect to restim.
 1. Click on the + at the bottom of the MFP GUI.
 2. Select WebSocket from the pop-up menu.
+![MFP websocket 1](https://user-images.githubusercontent.com/103541409/231049281-f7587c78-1ab4-4a52-9a67-f7a12f999103.jpg)
+
 3. Replace the default websocket address with 'ws://localhost:12346/`
+![MFP Websocket 2](https://user-images.githubusercontent.com/103541409/231049308-44c810bd-bd25-43f3-adbd-6b71e456861a.jpg)
+
 4. Click the Connect arrow icon (>)
 
+## Starting Video and funscripts playing through restim ##
+
+Once you have completed the restim calibration and are satisfied with your individual settings:
+1. Click on the green MFP Play (>)  button at the top of the GUI and enjoy!
+Note: Feel free to tweak / adjust the restim calibrations as needed or desired.  This can be done on the fly while the video and estim signals are playing.  Just be careful not to overdrive the settings.
 
 
 
