@@ -1,7 +1,7 @@
 # MultiFunPlayer (MFP) setup
 
 ## MFP Installation Guide  ##
-[[MFP Installation Guide | Installation-Guide]]
+[[MFP Installation Guide | MFP-Installation]]
 
 Restim automatically starts a websocket server on startup. To connect with MultiFunPlayer, 
 add a new websocket output with address `ws://localhost:12346/`
