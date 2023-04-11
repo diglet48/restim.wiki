@@ -1,4 +1,4 @@
-# MultiFunPlayer (MFP) setup
+## MultiFunPlayer (MFP) setup  ##
 
 [[MFP Installation Guide | MFP-Installation]]
 
