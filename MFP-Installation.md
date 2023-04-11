@@ -14,6 +14,3 @@
 6. Unzip MultiFunPlayer zip files with File Explorer.
 ## Run MFP ##
 1. Open the unzipped folder and run multifunplayer.exe  Note: You may get a system pop-up message warning about running third party software.  Click on the more info (or similar) button, and select the run anyway (or similar) button.
-## Install video codec(s) ##
-When the MFP GUI (graphical user interface) opens, you will need to do the following:
-1. Select a video codec from the 
