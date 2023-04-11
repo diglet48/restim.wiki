@@ -4,8 +4,9 @@
 
 ## Installing video codec(s) ##
 To install a video codec (player), click on the + button at the top right corner of the GUI and select a codec.
+![MFP codecs](https://user-images.githubusercontent.com/103541409/231035798-0facd672-2504-4358-b7ec-debf0d229926.jpg)
 
-![MFP codecs](https://user-images.githubusercontent.com/103541409/231035452-9a30a704-604a-4f1c-af5e-62fabdba2337.jpg)
+
 
 
 Restim automatically starts a websocket server on startup. To connect with MultiFunPlayer, 
