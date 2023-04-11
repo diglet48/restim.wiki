@@ -11,7 +11,6 @@ To install a video codec (player), click on the + button at the top right corner
 ![MFP codecs](https://user-images.githubusercontent.com/103541409/231035798-0facd672-2504-4358-b7ec-debf0d229926.jpg)
 
 ## Add restim as a device ##
-
 MultiFunPlayer can load these files automatically, use this device setup:
 1. Click on the Settings Icon (Gear) on the top menu bar.
 2. Click "Device" from the pop-up menu.
