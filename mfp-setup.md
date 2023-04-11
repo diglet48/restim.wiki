@@ -28,11 +28,11 @@ add a new websocket output with address `ws://localhost:12346/`
 ![MFP devices](https://user-images.githubusercontent.com/103541409/231043161-6e5bddc0-47d9-4d6a-bbca-4d4e8d7aa0e6.jpg)
 
 4. Change the cloned device name to restim, and click the green check button.
+5. Edit the device page to look like:
 
+![Multifunplayer screenshot](images/MFP-screenshot-1.png)
 
 Restim requires 2D coordination data, `xxx.alpha.funscript` and `xxx.beta.funscript`.
 MultiFunPlayer can load these files automatically, use this device setup:
-
-![Multifunplayer screenshot](images/MFP-screenshot-1.png)
 
 In a pinch, you can also load 1d funscripts and use MFP to generate the second axis automatically. 
