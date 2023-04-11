@@ -11,7 +11,7 @@ To install a video codec (player), click on the + button at the top right corner
 ![MFP codecs](https://user-images.githubusercontent.com/103541409/231035798-0facd672-2504-4358-b7ec-debf0d229926.jpg)
 
 ## Add restim as a device ##
-Note: Restim requires 2D coordination data, `xxx.alpha.funscript` and `xxx.beta.funscript`.
+
 MultiFunPlayer can load these files automatically, use this device setup:
 1. Click on the Settings Icon (Gear) on the top menu bar.
 2. Click "Device" from the pop-up menu.
@@ -25,7 +25,8 @@ MultiFunPlayer can load these files automatically, use this device setup:
 ![Multifunplayer screenshot](images/MFP-screenshot-1.png)
 
 ## Load L0 and L1 funscript files ##
-Note: In order to load the funscript files, you must select a video file for the codec to play.  For the MVP codec, simply drag and drop a video file on the MVP player.  MFP defaults to the video folder to locate the corresponding funscript files.
+Note 1: Restim requires 2D coordination data, `xxx.alpha.funscript` and `xxx.beta.funscript`.  The restim program can convert 1D funscript files to 2D coordinated data.
+Note 2: In order to load the funscript files, you must select a video file for the codec to play.  For the MVP codec, simply drag and drop a video file on the MVP player.  MFP defaults to the video folder to locate the corresponding funscript files.
 1. Select (click) the L0 axis icon.
 2. On the Axis line, click the file icon (first on the left).
 3. Click Load from the pop-up menu.
