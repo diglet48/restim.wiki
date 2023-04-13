@@ -1,5 +1,5 @@
-Use the similar steps / strategies as described in the MFP Installation Guide link for finding and installing video codecs.  MVP example:
-1. Search (Google) "MVP codec".
+Use the similar steps / strategies as described in the MFP Installation Guide link for finding and installing video players.  MPV example:
+1. Search (Google) "MPV player".
 2. Select an installation (Sourceforge is a good choice).
 3. Download the latest version appropriate for your operating system.
 4. Unzip the files.
