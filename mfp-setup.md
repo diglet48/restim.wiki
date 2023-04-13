@@ -4,7 +4,7 @@
 
 ## Selecting video players ##
 
-[[Installing Video Codecs | installing-video-players]]
+[[Installing Video Players | installing-video-players]]
 
 To install a video player, click on the + button at the top right corner of the GUI and select a codec.
 
