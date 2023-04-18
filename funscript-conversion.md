@@ -1,5 +1,5 @@
 # Funscript Conversion 1D to 2D ##
-restim can convert 1D funscript files (typical one dimensional funscript files, e.g. found on Milovana or Eroscripts ) to 2 Dimensional (2 axes of freedom) funscript files.
+restim can convert 1D funscript files (typical one dimensional funscript files, e.g. found on Milovana or Eroscripts ) to 2D (2 axes of freedom) funscript files.
 1. Open (run) the restim program.
 2. Click on Tools in the upper left menu bar.
 3. Select Funscript conversion, a pop-up window appears.
