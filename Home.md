@@ -2,6 +2,7 @@
 
 * [[Phase diagram|phase-diagram]]
 * [[MultiFunPlayer setup|mfp-setup]]
+* [[Buttplug setup|buttplug-setup]]
 * [[Help with calibration|help-with-calibration]]
 
 
