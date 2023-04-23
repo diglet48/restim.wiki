@@ -1,3 +1,5 @@
+Buttplug is a generic sex toy control protocol.
+
 Restim can receive commands from buttplug, this requires some manual configuration.
 
 # Basic setup
@@ -33,7 +35,7 @@ You can now connect your buttplug-supported application to Intiface Central (def
 
 # Multi-axis support
 
-It is possible to add multi-axis support to Buttplug. This has unintended consequences for software wasn't designed with multi-axis in mind, so only do this if you know what you're doing.
+It is possible to add multi-axis support to Buttplug. The vast majority of software works better if you **do not** do this.
 
 Open `buttplug-device-config.json`.
 
