@@ -43,27 +43,27 @@ Modify the "defaults" key to:
 
 ```
 "defaults": {
-        "name": "TCode v0.3 (Single Linear Axis)",
-        "messages": {
-          "LinearCmd": [
-            {
-              "StepRange": [
-                0,
-                100
-              ],
-              "ActuatorType": "Position"
-            },
-            {
-              "StepRange": [
-                0,
-                100
-              ],
-              "ActuatorType": "Position"
-            }
-          ],
-          "FleshlightLaunchFW12Cmd": {}
-        }
+  "name": "TCode v0.3 (Single Linear Axis)",
+  "messages": {
+    "LinearCmd": [
+      {
+        "StepRange": [
+          0,
+          100
+        ],
+        "ActuatorType": "Position"
+      },
+      {
+        "StepRange": [
+          0,
+          100
+        ],
+        "ActuatorType": "Position"
       }
+    ],
+    "FleshlightLaunchFW12Cmd": {}
+  }
+}
 ```
 
 Restart Intiface Central.
