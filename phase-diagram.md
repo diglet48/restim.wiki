@@ -15,9 +15,7 @@ A position in the phase diagram represents one particular sensation:
 | ![phase diagram](images/phase-diagram-at-center.png)  | Strong sensation in all electrodes                                     |         
 | ![phase diagram](images/phase-diagram-arbitrary.png)  | Strong sensation in neutral and left electrodes, weak right            |
 
-The software generates the left and right audio channel based on the position. 
-
-The position can be controlled with funscripts.
+The main idea is that changing the position changes the location of the sensation, but the intensity stays constant. This greatly simplifies the creation of funscripts. To achieve this, the user has to calibrate his individual setup once.
 
 # Technical details
 
