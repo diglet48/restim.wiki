@@ -29,7 +29,7 @@ Browse to the Intiface Central configuration directory. On windows, this directo
 
 Start Intiface Central. Make sure "Device Websocket Server" is enabled.
 
-Start Restim. In settings, enable Buttplug WSDM (Websocket Device Manager) and input the WSDM address. By default, this is `ws://127.0.0.1:54817`. Restart Restim, you should see a few messages in the Intiface Central log indicating the process worked. In the Intiface Central, devices tab, you can test simple movement.
+Start Restim. In settings, enable Buttplug WSDM (Websocket Device Manager) and input the WSDM address. By default, this is `ws://127.0.0.1:54817`. Restart Restim, you should see a few messages in the Intiface Central log indicating the process worked. In Intiface Central, devices tab, you can test simple movement.
 
 You can now connect your buttplug-supported application to Intiface Central (default `ws://127.0.0.1:12345`) and start sending commands.
 
