@@ -8,7 +8,7 @@ I wrote a simple program to A/B test different signals. One signal was always a 
 and the other signal was random in the range 600-1500hz. I adjusted the volume until both
 signals felt similar in intensity.
 
-![carrier freq vs volume](images/carrier-freq-vs-volume.png)
+![carrier freq vs volume](stimbox/images/carrier-freq-vs-volume.png)
 
 Lower frequency signals require a boosted volume to feel similar. This is likely caused by the
 high-pass filter in my box and should not be generalized to other boxes. Other stimmers report
@@ -16,7 +16,7 @@ opposite results.
 
 Next, I measured the current for the calibrated signals:
 
-![carrier freq vs current](images/carrier-freq-vs-amps.png)
+![carrier freq vs current](stimbox/images/carrier-freq-vs-amps.png)
 
 | freq | Current |
 |------|---------|
