@@ -44,7 +44,7 @@ I measured the impedance of some windings on sample #1 with a signal generator a
 | 20,000 Hz |        2795 Ω |          2290 Ω |
 | 50,000 Hz |         393 Ω |           410 Ω |
 
-![transformer impedance image](images/transformer-impedance-10w.png)
+![transformer impedance image](../images/transformer-impedance-10w.png)
 
 The fact that the parallel resistor flattens the impedance curve can be seen as a good thing
 for three-phase arrangements, but most of the effect occurs at frequencies too high for stimming.
@@ -64,6 +64,6 @@ for three-phase arrangements, but most of the effect occurs at frequencies too h
 | 20,000 Hz |         8.1 Ω | 
 | 50,000 Hz |         3.9 Ω | 
 
-![transformer impedance image](images/transformer-impedance-4ohm.png)
+![transformer impedance image](stimbox/images/transformer-impedance-4ohm.png)
 
 The ratio between resistance high/low is approximately 16.66^2.
