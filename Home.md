@@ -18,6 +18,6 @@ There are currently three methods to control Restim from other applications.
 
 For developers.
 
-* [[Stimbox measurements|stimbox-introduction]]
+* [[Stimbox measurements|stimbox]]
 * [[Hardware calibration|hardware-calibration]]
 
