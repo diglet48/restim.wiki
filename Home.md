@@ -2,7 +2,7 @@
 
 There are currently three methods to control Restim from other applications.
 
-1. Buttplug. Synchronize video with [ScriptPlayer](https://github.com/FredTungsten/ScriptPlayer) or [FapTap.net](faptap.net). Refer to the [[Buttplug setup instructions|buttplug-setup]].
+1. Buttplug. Synchronize video with [ScriptPlayer](https://github.com/FredTungsten/ScriptPlayer) or [FapTap.net](https://faptap.net). Refer to the [[Buttplug setup instructions|buttplug-setup]].
 
 2. Multifunplayer. Synchronize video with [MultiFunPlayer](https://github.com/Yoooi0/MultiFunPlayer). This is currently the only way to play multi-axis scripts. Refer to [[MultiFunPlayer setup instructions|mfp-setup]].
 
