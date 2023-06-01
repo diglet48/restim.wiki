@@ -9,10 +9,10 @@ My stimbox is a [lolol2 design](https://milovana.com/forum/viewtopic.php?t=23302
 I performed many measurements on this box.
 
 - Characterizing the [elma TT IZ1892 transformer](elma-tt-iz1982-transformer).
-- Measuring the impact of the [parallel resistor](../effect-of-parallel-resistor).
-- Testing different values for the [series resistor](../effect-of-series-resistor).
-- Nerve sensitivity, does it depend on frequency? [Measured it](../nerve-sensitivity).
-- Multi-phase modelling: [multi phase circuits](../multi-phase-equivalent-circuits)
+- Measuring the impact of the [parallel resistor](effect-of-parallel-resistor).
+- Testing different values for the [series resistor](effect-of-series-resistor).
+- Nerve sensitivity, does it depend on frequency? [Measured it](nerve-sensitivity).
+- Multi-phase modelling: [multi phase circuits](multi-phase-equivalent-circuits)
 
 Short summary:
 
