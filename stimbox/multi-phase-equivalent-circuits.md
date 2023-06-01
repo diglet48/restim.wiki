@@ -3,24 +3,24 @@
 
 Here is a simplified view of a one-phase circuit:
 
-![img.png](images/circuit-1phase-1.png)
+![img.png](stimbox/images/circuit-1phase-1.png)
 
 The 1k resistor represents the skin resistance, there is one resistor for the positive lead
 of the channel and one for the negative lead.
 
 A transformer is a voltage source with an internal resistance, simplified as:
 
-![img.png](images/circuit-1phase-2.png)
+![img.png](stimbox/images/circuit-1phase-2.png)
 
 The 4k resistor represents the internal resistance of the transformer.
 
 For three-phase:
 
-![img.png](images/circuit-3phase-1.png)
+![img.png](stimbox/images/circuit-3phase-1.png)
 
 for 5-phase:
 
-![img.png](images/circuit-5hpase-1.png)
+![img.png](stimbox/images/circuit-5hpase-1.png)
 
 ## Solution
 
@@ -146,4 +146,4 @@ noise is only ~2% of the signal. Consensus seems to be that this doesn't matter.
 Although the TPA3116 aggressively tries to drive the left channel down to zero, 
 the actual effect is minor and may only change the actual skin current by 1 or 2%.
 
-![scope view](images/threephase-backdrive.png)
+![scope view](stimbox/images/threephase-backdrive.png)
