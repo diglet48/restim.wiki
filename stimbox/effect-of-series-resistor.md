@@ -1,12 +1,12 @@
 We're looking at this schematic. The TPA3116 is used as signal generator.
 
-![simple schematic](images/simplified-schematic.png) 
+![simple schematic](stimbox/images/simplified-schematic.png) 
 
 # Carrier frequency dependent effects?
 
 Instead of a 440Ω, we use 2kΩ, we vary the series resistor value.
 
-![chart](images/carrier-freq-vs-amps-series-resistor.png)
+![chart](stimbox/images/carrier-freq-vs-amps-series-resistor.png)
 
 We are looking for a flat response. The sample with 26Ω does not impress, although it
 can be argued that most of the yank occurs at frequencies too high for stimming.
@@ -29,7 +29,7 @@ We choose a 4Ω / 22Ω series resistor and measure the current at varying load.
 
 Normalized:
 
-![chart](images/current-vs-series-resistor.png)
+![chart](stimbox/images/current-vs-series-resistor.png)
 
 We can see clearly that higher series resistor results in a more constant current device. 
 If there is inconsistent contact with an electrode, a higher series resistor will cause
