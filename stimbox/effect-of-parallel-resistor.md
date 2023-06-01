@@ -1,6 +1,6 @@
 We compare these two schematics. The TPA3116 is used as signal generator.
 
-| ![simple schematic](images/simplified-schematic.png) | ![circuit with parallel resistor](images/schematic-with-parallel-resistor.png) |
+| ![simple schematic](stimbox/images/simplified-schematic.png) | ![circuit with parallel resistor](stimbox/images/schematic-with-parallel-resistor.png) |
 |------------------------------------------------------|--------------------------------------------------------------------------------|
 
 # Carrier frequency dependent effects?
@@ -36,7 +36,7 @@ Then we measure the current over the high-side resistor by measuring the voltage
 | 5000 | 47.3   | 43.6   | 28.7   | 24.4   |
 
 
-![chart](images/carrier-freq-vs-amps-v2.png)
+![chart](stimbox/images/carrier-freq-vs-amps-v2.png)
 
 We are looking for a flat response, all tested setups deliver. What we can conclude here
 is that the parallel resistor doesn't do anything for this specific test.
