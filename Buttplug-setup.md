@@ -35,7 +35,7 @@ You can now connect your buttplug-supported application to Intiface Central (def
 
 # Multi-axis support
 
-It is possible to add multi-axis support to Buttplug. The vast majority of software works better if you **do not** do this.
+The following section describes an **experimental setup** to add multi-axis support to Buttplug. This breaks most software. **Skip this section** unless you specifically want to test multi-axis scripts.
 
 Open `buttplug-device-config.json`.
 
