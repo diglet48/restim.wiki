@@ -8,6 +8,7 @@ Download [Intiface Central](https://intiface.com/central/)
 
 Browse to the Intiface Central configuration directory. On windows, this directory is located in `C:\Users\[UserName]\AppData\Roaming\com.nonpolynomial\intiface_central\config\`. Create a new file `buttplug-user-device-config.json` with the following contents. 
 
+> BUG: Intiface Central 2.4 overwrites this file on close. So you have to repeat this step every time, or use Intiface Central version 2.3.
 
 ```
 {
