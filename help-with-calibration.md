@@ -8,18 +8,14 @@ The main interface offers three controls and is shown below:
 
 ![Screenshot of calibration interface](images/calibration-screenshot.png)
 
-Neutral power adjusts the balance of top/bottom. If you feel the sensation in the 
-top / neutral position is too high, reduce this.
+The most important settings are Neutral power and Right power. 
+These adjust the volume of the top/bottom and right/left of the phase diagram, respectively.
 
-Right power adjust the balance of left/right. If you feel the sensation of positions 
-on the right is too high, reduce this.
+To calibrate, select the circle pattern and slowly increase the volume. It's likely that you will only feel something when phase diagram indicates a position in the top of the circle. Decrease the neutral power until the top and bottom position feels equally strong. Repeat the same for the right power setting.
 
-Center power adjusts the volume in the center relative to the edges.
+The goal is to adjust the neutral and right parameters until the signal intensity is equal all around the circle.
 
-I found it works best to use the circle pattern, adjust the values for Neutral and Right 
-until the sensation feels equally strong all around the circle. Afterwards, select any other 
-pattern and adjust the center power.
-
+The Center power setting adjusts the volume when the position is at the center, use any of the other patterns to calibrate this. Almost always a value from -0.5 to -0.7 works.
 
 # Suggested settings
 
