@@ -1,3 +1,9 @@
+## Summary
+
+Carrier frequency 500-1000Hz, doesn't really matter what you choose.
+
+Frequency modulation around 50Hz or higher for smooth signals, lower for harsh signals.
+
 ## Carrier frequency
 
 E-stim signals can be generated with various frequencies, called the carrier frequency.
