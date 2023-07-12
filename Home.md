@@ -1,6 +1,6 @@
 # Connecting to Restim
 
-There are currently three methods to control Restim from other applications.
+Restim only generates the signals. It relies on other applications to receive funscript data. Here are the options:
 
 1. Buttplug. Synchronize video with [ScriptPlayer](https://github.com/FredTungsten/ScriptPlayer) or [FapTap.net](https://faptap.net). Refer to the [[Buttplug setup instructions|buttplug-setup]].
 
@@ -8,11 +8,14 @@ There are currently three methods to control Restim from other applications.
 
 3. Direct UDP connection. For use with [ToySerialController](https://github.com/Yoooi0/ToySerialController) for usage in VAM (Virt-A-Mate). See [Post on milovana](https://milovana.com/forum/viewtopic.php?p=346424#p346424) for troubleshooting.
 
-# How it works
+
+Once you managed to connect Restim to one of these applications, 
+the [[quickstart|quickstart]] explains how to customize the signal.  
+
+# Advanced topics
 
 * [[Phase diagram|phase-diagram]], explains how the graphic works.
-* [[Help with calibration|help-with-calibration]]
-* [[Frequency modulation|frequency-modulation]] 
+* [[Frequency modulation|frequency-modulation]], basic explanation of the theory.
 
 # Research notes
 
