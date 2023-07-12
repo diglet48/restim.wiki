@@ -14,6 +14,7 @@ the [[quickstart|quickstart]] explains how to customize the signal.
 
 # Advanced topics
 
+* [[Quickstart|quickstart]].
 * [[Phase diagram|phase-diagram]], explains how the graphic works.
 * [[Frequency modulation|frequency-modulation]], basic explanation of the theory.
 
