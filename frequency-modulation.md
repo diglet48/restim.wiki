@@ -34,7 +34,7 @@ resistance decreases as the frequency increases.
 
 The higher the frequency of the signal, the easier it is to push a lot of current though a small area. 
 The nerve endings also appear to be less sensitive to high frequency signals, because of this
-you're more likely to turn up the signal too high and burn yourself.
+you're more likely to turn up the signal too high and cause burns.
 
 Skin resistance also depends on electrode area and electrode material.
 
@@ -76,7 +76,8 @@ This may explain a large part of the perceived difference between stereostim and
 
 Earlier we gave an example of 500hz carrier frequency. You might assume that because we're
 stimulating the nerve with a 500hz signal, it also fires 500 times per second. 
-But what actually happens is that the nerve fires once, waits a while to reset, and then fires again.
+But what actually happens is that the nerve fires once, waits a while to reset, 
+and then fires again.
 This wastes energy and causes some problems with nerve recovery.
 
 The solution is to stimulate the nerve with a short burst of 500hz signal, 
@@ -119,3 +120,31 @@ This is mathematically the same as amplitude modulation, just more confusing. Se
 formulas.
 
 
+## Some tricks
+
+### Volume ramp
+
+If we increase the volume from 0% to 100% immediately, this will generate a large spike
+in neuronal activity (onset response), this can generate a painful sensation. 
+To make the signal feel smoother, the signal should be ramped.  
+
+![Image showing the effect of different volume ramps](images/signal-ramp-activity.png)  
+([Novel Stimulation Paradigms with Temporally-Varying Parameters to Reduce Synchronous Activity at the Onset of High Frequency Stimulation in Rat Hippocampus](https://www.frontiersin.org/articles/10.3389/fnins.2017.00563/full))
+
+My setup ramps from 70% from 100% in 30s. This reduces, but not eliminates, the effect.
+
+It'd be nice to know what the ideal ramp looks like.
+
+### Varying IPI
+
+Rather than stimulating with a constant 100hz pulse rate, some academics are running experiments
+where they vary the inter-pulse-interval (IPI). 
+One approach is to randomize the IPI between 5-10ms. This seems to have the effect of slowing
+numbing significantly. In my testing, such signal causes a slightly tingly sensation.  
+https://www.frontiersin.org/articles/10.3389/fnins.2020.00397/full  
+https://www.mdpi.com/2076-3425/11/4/509
+
+
+A different approach would be to stimulate with a constant 100hz pulse rate, but randomly omit a pulse, 
+or insert one extra pulse.  
+https://iopscience.iop.org/article/10.1088/1741-2552/acb013/meta
