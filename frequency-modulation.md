@@ -32,11 +32,14 @@ resistance decreases as the frequency increases.
 ![skin resistance vs frequency](images/skin-resistance-vs-frequency.png)  
 (Medical Instrumentation: Application and Design, John G. webster)
 
-The higher the frequency of the signal, the easier it is to push a lot of current though a small area. 
-The nerve endings also appear to be less sensitive to high frequency signals, because of this
-you're more likely to turn up the signal too high and cause burns.
+The nerves appear to be less sensitive to high-frequency signals. 
+I ran tests in the range 500-1000hz and the higher the carrier frequency, the more current
+is needed for the same subjective intensity. Because of this higher-frequency signals are
+more likely to cause burns.
 
-Skin resistance also depends on electrode area and electrode material.
+Skin resistance also depends on electrode area and electrode material. 
+Large internal electrodes can have resistance as low as 200Ω, 
+a typical value for testing is 500Ω.
 
 The frequency-resistance relationship has implications for the signal "depth". 
 This is illustrated below:
@@ -80,8 +83,8 @@ But what actually happens is that the nerve fires once, waits a while to reset,
 and then fires again.
 This wastes energy and causes some problems with nerve recovery.
 
-The solution is to stimulate the nerve with a short burst of 500hz signal, 
-give the cells some time to rest, and then fire another burst of 500hz signal. 
+The solution is to stimulate the nerve with a short burst of carrier signal, 
+give the cells some time to rest, and then fire another burst of carrier signal. 
 This is called amplitude modulation. 
 This also helps to save energy and reduce the chance of burns.
 
@@ -148,3 +151,10 @@ https://www.mdpi.com/2076-3425/11/4/509
 A different approach would be to stimulate with a constant 100hz pulse rate, but randomly omit a pulse, 
 or insert one extra pulse.  
 https://iopscience.iop.org/article/10.1088/1741-2552/acb013/meta
+
+
+More testing is needed, but the following effects of random IPI have been mentioned:
+* Slightly more tingly sensation
+* Less painful when suddenly increasing the volume or with fast movements
+* Feels slightly more natural in long sessions
+* Slows down numbing
