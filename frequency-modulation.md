@@ -103,10 +103,11 @@ https://www.frontiersin.org/articles/10.3389/fnins.2018.00783/full
 
 If we fire too fast, the electricity starts to mess with the recovery process of the
 neurons and this results in a decrease in neuron firing rate. 
-In rats, a signal of 100hz gives the highest firing rate, probably similar for humans.
+We believe the firing rate that results in the maximum nerve activation is slightly below 100hz.
 
 In my testing, modulation frequencies around 10hz feel really rough and not pleasurable. 
-50hz feels very smooth, 100hz feels a bit smoother, but not much.
+50hz feels very smooth, 100hz feels a bit smoother, but not much. 
+Some individuals prefer a slightly rough signal in the 30-40hz range.
 
 Restim offers various ways to control the modulation shape. This needs additional research.
 
@@ -138,7 +139,7 @@ My setup ramps from 70% from 100% in 30s. This reduces, but not eliminates, the 
 
 It'd be nice to know what the ideal ramp looks like.
 
-### Varying IPI
+### Varying pulse rate
 
 Rather than stimulating with a constant 100hz pulse rate, some academics are running experiments
 where they vary the inter-pulse-interval (IPI). 
@@ -158,3 +159,33 @@ More testing is needed, but the following effects of random IPI have been mentio
 * Less painful when suddenly increasing the volume or with fast movements
 * Feels slightly more natural in long sessions
 * Slows down numbing
+
+### Varying intensity
+
+Instead of randomly varying the IPI, we can also randomly vary the amplitude of 
+individual pulses. Needs research.
+
+### Asymmetric pulses
+
+Restim tries very hard to generate "symmetric" biphasic pulses because they are safer. However, 
+asymmetric pulses allow for some interesting effects.
+
+> Safety warning: If signals aren't charge-balanced over a short time period
+> the probability of causing permanent nerve damage increases significantly. 
+> Generating charge-balanced asymmetric waveforms on stereostim is extremely hard.
+> Do not try this at home.
+
+The following image shows the nerve activation area (color coded) for various pulses.
+
+![nerve activation image](images/asymmetric-pulses-nerve-activation-area.png)  
+([In vivo microstimulation with cathodic and anodic asymmetric waveforms modulates
+spatiotemporal calcium dynamics in cortical neuropil and pyramidal neurons of male mice.](https://onlinelibrary.wiley.com/doi/am-pdf/10.1002/jnr.24676))
+
+We can clearly see that the nerve activation area depends on the 
+order and length of the high/low pulses. Even with symmetric biphasic pulses, 
+flipping the polarity slightly changes the sensation. 
+This allows for the creation of moving effects with only two electrodes.
+
+There are commercial boxes that exploit this effect. 
+The ET232 'stroke' mode flips the polarity every so often.
+The 2B uses monophasic pulses, so the sensation changes depending on how you wire things up, this approach is not recommended for new designs. 
