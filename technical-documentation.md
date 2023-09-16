@@ -28,8 +28,8 @@ Where $T_{P2C}$ is the potential to channel matrix [described here](multi-phase-
 and the carrier signal is 
 
 $$\text{carrier\\_signal} = \left[\begin{matrix}
-  \cos(\omega)\\
-  \sin(\omega)\end{matrix}\right]
+  \cos(t * \pi * 2 * \text{frequency})\\
+  \sin(t * \pi * 2 * \text{frequency})\end{matrix}\right]
 $$
 
 The projection on the complex plane if the complicated part.  
