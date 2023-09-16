@@ -32,7 +32,7 @@ $$\text{carrier\\_signal} = \left[\begin{matrix}
   \sin(t * \pi * 2 * \text{frequency})\end{matrix}\right]
 $$
 
-The projection on the complex plane if the complicated part.  
+The projection on the complex plane is the complicated part.  
 For four or more phases, we use an iterative approach. An exact solution exists for threephase which is described below.
 
 $$\begin{align}
