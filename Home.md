@@ -23,5 +23,6 @@ the [[quickstart|quickstart]] explains how to customize the signal.
 For developers.
 
 * [[Stimbox measurements|stimbox]]
+* [[Technical documentation|technical-documentation]]
 * [[Hardware calibration|hardware-calibration]]
 
