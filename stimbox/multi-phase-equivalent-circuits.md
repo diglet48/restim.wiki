@@ -132,7 +132,7 @@ phase diagram. For more phases, it becomes a lot harder.
 # Threephase specific information
 
 The diagrams assume first channel positive is connected to second channel negative,
-this is different from the classic threephase arrangement which connects both neutrals
+this is different from the classic threephase arrangement which connects both negatives
 together. This is why we use this matrix instead:
 
 $$\begin{bmatrix}
