@@ -129,6 +129,27 @@ For single-channel, there is nothing that can be adjusted so that's easy. For th
 there are two independent variables (if we ignore volume), which is easy to visualize in a 2D 
 phase diagram. For more phases, it becomes a lot harder.
 
+# Threephase specific information
+
+The diagrams assume first channel positive is connected to second channel negative,
+this is different from the classic threephase arrangement which connects both neutrals
+together. This is why we use this matrix instead:
+
+$$\begin{bmatrix}
+        V_1 \text{(left channel)} \\ 
+        V_2 \text{(right channel)} \\ 
+        0 \end{bmatrix} = 
+    \begin{bmatrix}1 & -1 & 0 \\
+                   1 & 0 & -1  \\
+                   1 & 1 & 1 \\ \end{bmatrix} *  
+    \begin{bmatrix}
+        I_1 \\ 
+        I_2 \\ 
+        I_3 \end{bmatrix}
+$$
+
+Hardware calibration is performed afterwards, refer to source code for details.
+
 # Measurements
 
 >> Need new measurements
