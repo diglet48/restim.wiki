@@ -47,17 +47,12 @@ I recommend keeping the center power at -0.5 for the first few sessions.
 For the electrode configuration: Neutral head, Left shaft, Right below balls, I usually arrive at -5 for Neutral and -0.5 for Right. These numbers will vary dependent on electrode positions and mood.
 
 
-# Carrier frequency and modulation
+# Pulse settings
 
-![carrier screenshot](images/carrier-screenshot.png)
+![pulse settings screenshot](images/pulse-settings.png)
 
-For first few sessions, I recommend using settings as shown.
+These settings change the waveform shape, play around with the settings to slightly modify the sensation.
 
-Once you get more accustomed to the software, you can try:
-* Playing with modulation frequency.
-* Playing with the carrier frequency.
-* Adding a second modulation on top of the first one. For example: 5hz at 20% modulation.
- 
 # Volume
 
 ![volume screenshot](images/volume-screenshot.png)
