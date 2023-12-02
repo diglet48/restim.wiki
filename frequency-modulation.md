@@ -1,45 +1,37 @@
 ## Summary
 
-When you are starting out, choose these settings:
+This page will explain various signal generation tricks, categorized as follows:
+* Carrier frequency and pulse shape
+* Pulse rate, sometimes referred to as amplitude modulation
+* Multi-phase
+* Other tricks
 
-* Carrier frequency: 700Hz  
-* Amplitude modulation: 50hz, 100% depth
 
-After a few sessions, try:
-* modifying the modulation frequency, try 10hz, 40hz or 80hz
-* modifying the carrier frequency. Try 500hz or 1000hz
 
-When modifying the modulation frequency, the effect is quite obvious even at small adjustments. You should be able to feel the difference immediately. 
-Modifying the carrier frequency is more subtle, 
-try to remember how it felt in your last session and see if you can perceive a difference. 
+## Carrier frequency and pulse shape
 
-## Deep dive: carrier frequency
-
-E-stim signals can be generated with various frequencies, called the carrier frequency.
-This is generally in the range of 500Hz to 1000Hz. 
+E-stim signals can be generated with various frequencies, called the carrier frequency. 
 
 ![500hz carrier frequency](images/carrier-frequency-audacity.png)
 
-Very low frequencies (particularly DC) can cause electrolysis which is very bad. 
-Very high frequencies require special attention to prevent burns, modulation can prevent this (explained later).
-Some DIY stim boxes even have hardware that filters these frequencies.
+Very low frequencies (particularly DC) can cause electrolysis, which is very bad. 
+Very high frequencies can result in low power efficiency and burns. 
+A frequency between 500hz and 1000hz is a conservative estimate of safe ranges for stereostim, 
+but higher frequencies are also safe if the duty cycle is sufficiently low. 
+Pulse-based boxes have basically infinite carrier frequency.
 
 
-Changing the carrier frequency affects how easy the signal passes through the skin. 
-At very low frequencies the skin has very high resistance, 
-resistance decreases as the frequency increases.
+Skin resistance depends on the carrier frequency, the higher the frequency the lower the resistance. 
+Refer to [Skin resistance measurements](stimbox/skin-resistance) for data with various electrode materials. 
 
 ![skin resistance vs frequency](images/skin-resistance-vs-frequency.png)  
 (Medical Instrumentation: Application and Design, John G. webster)
 
-The nerves appear to be less sensitive to high-frequency signals. 
-I ran tests in the range 500-1000hz and the higher the carrier frequency, the more current
-is needed for the same subjective intensity. Because of this higher-frequency signals are
-more likely to cause burns.
-
-Skin resistance also depends on electrode area and electrode material. 
-Large internal electrodes can have resistance as low as 200Ω, 
-a typical value for testing is 500Ω.
+Nerves are less sensitive to high-frequency (continuous) signals, 
+this is the strength-duration curve. 
+I measured when doubling the frequency from 500hz to 1000hz, 
+about 30% more current is required to result in equivalent nerve activation.
+This is the reason high-frequency signals are more likely to cause burns.
 
 The frequency-resistance relationship has implications for the signal "depth". 
 This is illustrated below:
@@ -62,40 +54,43 @@ In summary, high frequency signals are useful for:
 Low frequency signals are useful for:
 - Stimulating nerves close to the surface
 
-In terms of hardware and threephase, changing the carrier frequency affects transformer 
-impedance, which has a large effect on the threephase calibration parameters.
-Also, various stimboxes have different frequency-volume characteristics. 
-So even if you manage to create a funscript that modifies the carrier frequency and feels
-nice on your hardware, it likely won't be portable to other hardware. 
-This makes modifying the carrier frequency dynamically with a funscript somewhat of a dead end, 
-choosing a static carrier frequency avoids these problems.
-
 ### Pulse-based devices
 
 Pulse-based devices that use square waveforms behave as if they have very high carrier frequency. 
-This may explain a large part of the perceived difference between stereostim and pulse-based. 
+This may explain a large part of the perceived difference between stereostim and pulse-based.
 
-## Deep dive: amplitude modulation
+Refer to "Strength-Duration Curve for an Electrically Excitable
+Tissue Extended Down to Near 1 Nanosecond" for nerve activation data with square pulses
+of various width.
+
+### Discussion
+
+We actually aren't sure whether all these factors have an effect on how the signal feels. 
+Some users report lower frequency signals have more 3D effect. More research is needed.
+
+Changing the carrier frequency during play with threephase is very complicated because
+the calibration gets messed up when the skin resistance changes.
+
+## Pulse rate
 
 Earlier we gave an example of 500hz carrier frequency. You might assume that because we're
 stimulating the nerve with a 500hz signal, it also fires 500 times per second. 
-But what actually happens is that the nerve fires once, waits a while to reset, 
-and then fires again.
-This wastes energy and causes some problems with nerve recovery.
+But what actually happens is that the nerve fires once, takes a while to reset, 
+and then fires again. Stimulating the nerve while it's recovering is a waste of energy.
 
-The solution is to stimulate the nerve with a short burst of carrier signal, 
-give the cells some time to rest, and then fire another burst of carrier signal. 
-This is called amplitude modulation. 
-This also helps to save energy and reduce the chance of burns.
+The solution is to stimulate the nerve with a short burst of signal, 
+give the cells some time to rest, and then fire another burst of carrier signal.
 
 ![amplitude modulation example](images/carrier-frequency-modulation-audacity.png)  
 (Signal generated by Restim, 500hz carrier, 50hz amplitude modulation, 0.50 low bias)
 
+Commercial devices usually use square waveforms.
+
 How fast should we fire these bursts?
 When firing slow bursts of 1-10hz most nerves will have recovered every time we send a burst, 
-this results in lots of nerve activation over a short period of time and will feel painful.
-If we fire a bit faster at 50hz, a fraction of nerves that have recovered in time will fire, 
-firing pattern will be more random and less spiky, the signal will feel smoother. 
+this results in spiky nerve activation and will feel painful.
+If we fire a bit faster at 50hz, not all nerves will have recovered but this
+makes the firing pattern less spiky, the signal will feel smoother. 
 Image below gives experimental data.
 
 ![amplitude modulation nerve activation distribution](images/modulation-nerve-activation-distribution.png)  
@@ -103,16 +98,16 @@ https://www.frontiersin.org/articles/10.3389/fnins.2018.00783/full
 
 If we fire too fast, the electricity starts to mess with the recovery process of the
 neurons and this results in a decrease in neuron firing rate. 
-We believe the firing rate that results in the maximum nerve activation is slightly below 100hz.
+We believe the firing rate that results in the maximum nerve activation is slightly below 100hz. 
+There is no good reason to fire bursts faster than this.
 
-In my testing, modulation frequencies around 10hz feel really rough and not pleasurable. 
+In my testing, pulse frequencies around 10hz feel really rough and not pleasurable. 
 50hz feels very smooth, 100hz feels a bit smoother, but not much. 
 Some individuals prefer a slightly rough signal in the 30-40hz range.
 
 Restim offers various ways to control the modulation shape. This needs additional research.
 
 It works different for muscles, also needs research.
-
 
 Additional reading: https://gitlab.com/mantrid0/mpgenerator/-/blob/master/Readme.md#the-theory   
 
@@ -123,21 +118,6 @@ This is mathematically the same as amplitude modulation, just more confusing. Se
 [product-to-sum](https://en.wikipedia.org/wiki/List_of_trigonometric_identities#Product-to-sum_and_sum-to-product_identities) 
 formulas.
 
-
-## Some general tricks
-
-### Volume ramp
-
-If we increase the volume from 0% to 100% immediately, this will generate a large spike
-in neuronal activity (onset response), this can generate a painful sensation. 
-To make the signal feel smoother, the signal should be ramped.  
-
-![Image showing the effect of different volume ramps](images/signal-ramp-activity.png)  
-([Novel Stimulation Paradigms with Temporally-Varying Parameters to Reduce Synchronous Activity at the Onset of High Frequency Stimulation in Rat Hippocampus](https://www.frontiersin.org/articles/10.3389/fnins.2017.00563/full))
-
-My setup ramps from 70% from 100% in 30s. This reduces, but not eliminates, the effect.
-
-It'd be nice to know what the ideal ramp looks like.
 
 ### Varying pulse rate
 
@@ -193,7 +173,7 @@ The 2B uses monophasic pulses, so the sensation changes depending on how you wir
 Onwrikbaar noted that if you send three pulses with the same polarity followed by three pulses
 with opposite polarity, it seems to result in more muscle activation than symmetric biphasic pulses.
 
-## Some three-phase tricks.
+## Multi-phase
 
 To use the tricks described here you need hardware capable of generating pulses on both 
 channels with identical phase. Most pulse-based devices cannot do this.
@@ -202,29 +182,34 @@ channels with identical phase. Most pulse-based devices cannot do this.
 
 We will look at a simple model of a hexagonal body with three flat electrodes.
 
-![blah](images/hexagonal_body/schematic.svg)
+![overview ](images/hexagonal_body/schematic.svg)
 
 When sending a pulse on the left channel, current flows between the neutral and left pad.
 
-![blah](images/hexagonal_body/left_channel.svg)
+![left channel pulse](images/hexagonal_body/left_channel.svg)
 
 There are multiple current paths. Most current will flow along the path with the least
 resistance. This will result in hot spots, in this case concentrated along the corners
 of the pad. 
 
-![blah](images/hexagonal_body/left_channel_2.svg)
+![left channel pulse, annotated](images/hexagonal_body/left_channel_2.svg)
 
 But if we send a pulse on the left and the right channel at the same time, the current
 density on the top pad becomes more uniform.
 
-![blah](images/hexagonal_body/left_channel_3.svg)
+![center channel pulse](images/hexagonal_body/left_channel_3.svg)
 
-By playing around with this effect the sensation can be moved around in the 
-area under the pad. 
+By playing around with this effect the sensation can be moved around much more 
+precisely than is possible on devices without overlapping pulses.
 
-This can give the sensation of a small pressure point moving around the body. I implemented
-a special mode in Restim to disable these tricks for a side-to-side comparison, the improvement
-was evident.
+I implemented a special mode in Restim to disable these tricks for a
+side-to-side comparison, the improvement was evident.
+
+### Pulse-based devices
+
+Restim uses an advanced signal generation algorithm to generate a moving sensation. 
+This algorithm only works with sine-wave signals. More research is needed to adapt
+these tricks to pulse-based devices.
 
 ### Differences in sensitivity
 
@@ -232,7 +217,7 @@ In most cases we won't have a perfectly hexagonal body, with pads of identical s
 to three positions with the same nerve sensitivity. 
 
 Let's suppose that the nerves at electrode 'L' are much less sensitive than at the other pads. 
-Like before we will send a pulse on the left channel...
+Like before we will send a pulse on the left channel:
 
 ![blah](images/hexagonal_body/left_channel.svg)
 
@@ -252,3 +237,18 @@ Differences in electrode placement and nerve sensitivity make scripting very dif
 Restim uses a calibration process to correct for these difficulties, 
 when writing scripts for Restim you can assume each pad has identical 
 area and nerve sensitivity.
+
+## Other tricks
+
+### Volume ramp
+
+If we increase the volume from 0% to 100% immediately, this will generate a large spike
+in neuronal activity (onset response), this can generate a painful sensation. 
+To make the signal feel smoother, the signal should be ramped.  
+
+![Image showing the effect of different volume ramps](images/signal-ramp-activity.png)  
+([Novel Stimulation Paradigms with Temporally-Varying Parameters to Reduce Synchronous Activity at the Onset of High Frequency Stimulation in Rat Hippocampus](https://www.frontiersin.org/articles/10.3389/fnins.2017.00563/full))
+
+My setup ramps from 70% from 100% in 30s. This reduces, but not eliminates, the effect.
+
+It'd be nice to know what the ideal ramp looks like.
