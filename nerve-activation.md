@@ -68,16 +68,19 @@ We use $\tau = 355\mu s$.
 
 Suppose we have a pulse of $I = 80mA$ and pulse width of $200\mu s$. $I_0$ can be calculated as:
 
-$I_0 = I_T / (1 + \frac{\tau}{pulsewidth} = \frac{80mA}{1 + \frac{355\mu s}{200\mu s}}) = 28.8mA$
+$I_0 = \frac{I_T}{1 + \frac{\tau}{\text{pulsewidth}}} = \frac{80mA}{1 + \frac{355\mu s}{200\mu s}} = 28.8mA$
 
 We want to generate a new pulse with the same subjective intensity but a pulse width of $100\mu s$. The current should be:
 
-$I_T = I_0 * (1 + \frac{\tau}{pulsewidth}) = $28.8mA * (1 + \frac{355\mu s}{100\mu s}) = 131mA$
+$I_T = I_0 * (1 + \frac{\tau}{\text{pulsewidth}})$ = $28.8mA * (1 + \frac{355\mu s}{100\mu s}) = 131mA$
 
 # Energy efficiency
 
 The stimulus energy per pulse attains a minimum value with a pulse width of $1.25\tau$.
-In this case the energy required is $2.46*I_0^2*R*\tau$ or $\frac{2.46*Q_0^2*R}{\tau}$. 
+In this case the energy required is 
+$2.46 I_0^2 R \tau $ 
+or 
+$\frac{2.46 Q_0^2 R}{\tau}$.
 (ref 1, equation 4.10 and 4.11).
 
 
