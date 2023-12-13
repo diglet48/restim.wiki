@@ -92,7 +92,7 @@ but the efficiency of high-frequency (>1000hz) continuous waveforms is extremely
 
 Subjective signal intensity (M) following a stimulus (I) is in the form of:
 
-$M = \alpha * I \sup{\beta}$
+$M = \alpha * I^\beta$
 
 $\alpha$ is a scaling constant and $\beta$ indicates rate of growth. 
 $\beta$ differs per body part and nerve type, 
