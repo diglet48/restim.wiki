@@ -33,7 +33,7 @@ The case for two electrodes is trivial.
 The position vector is 1 value between -1 and 1.
 
 1 specifies current flow. -1 specifies reverse current flow.  
-0 specifies a pulse with undefined net current flow (biphasic). 
+0 specifies a pulse with zero net current flow (biphasic). 
 The subjective intensity of this pulse must be the same as +1 or -1 pulse (requires calibration).
 
 For all values inbetween, hardware smoothly interpolates between these pulses.

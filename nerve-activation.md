@@ -8,6 +8,7 @@ We will discuss:
 * Muscle vs sensory nerve stimulation.
 * Pulse shape.
 * Skin depth.
+* Selective activation.
 
 
 # Theory
@@ -107,7 +108,8 @@ The cell potential is effectively the integral of the signal over the time const
 Multiple strong narrow pulses can be used to emulate the effects of a single weak long pulse.
 (ref 1 figure 4.23)
 
-When using monophasic pulses, it is very important to reverse the polarity regularly.
+When using monophasic pulses, it is very important to reverse the polarity regularly 
+to avoid negative electrochemical effects.
 
 
 # Muscle vs sensory nerve stimulation
@@ -135,13 +137,16 @@ Literature says the difference between biphasic sine and square waves is very sm
 (ref 1, figure 4.16).
 
 For short biphasic pulses, there is a difference in activation threshold for anode-first
-and cathode-first pulses. This effect disappears for pulse widths larger than $\tau$. 
+and cathode-first pulses. This effect disappears for pulse widths larger than $\tau$.
 
 Monophasic pulses are slightly more efficient than biphasic pulses. 
 There also is about a factor 5 difference in activation threshold
 between anode-first and cathode-first waveforms. 
 In clinical settings sometimes cathodic pulses are used for primary stimulus
 and anodic pulses for electrochemical reasons.
+
+The orientation of nerves in the skin is random, so it is difficult to control whether
+nerves are stimulated anode-first or cathode-first in typical stim setups.
 
 cathodic pulses followed by anodic pulses can sometimes infer with action-potential generation,
 it is recommended to have $100\mu s$ between phases to avoid this effect and improve energy efficiency.
@@ -173,6 +178,21 @@ In summary, high frequency signals are useful for:
 
 Low frequency signals are useful for:
 - Stimulating nerves close to the surface
+
+
+# Selective activation
+
+TODO: research
+
+>  Using conventional electrical stimulation waveforms
+with relatively narrow pulses, the largest diameter fibers are
+activated at the lowest stimulus amplitude. In motor nerves,
+activating large diameter fibers first corresponds to activating
+the largest motor units first. This recruitment order is
+opposite of the physiological case where the smallest motor units are recruited first.
+>
+> From Electrical stimulation of excitable tissue: design of
+efficacious and safe protocols
 
 
 # References
