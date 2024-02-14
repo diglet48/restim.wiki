@@ -8,8 +8,6 @@ Download [Intiface Central](https://intiface.com/central/)
 
 Browse to the Intiface Central configuration directory. On windows, this directory is located in `C:\Users\[UserName]\AppData\Roaming\com.nonpolynomial\intiface_central\config\`. Create a new file `buttplug-user-device-config.json` with the following contents. 
 
-> BUG: Intiface Central 2.4 overwrites this file on close. So you have to repeat this step every time, or use Intiface Central version 2.3. The Intiface Central developer is aware of this bug and is working on a fix.
-
 ```
 {
   "version": {
@@ -31,6 +29,8 @@ Browse to the Intiface Central configuration directory. On windows, this directo
 Start Intiface Central. Make sure "Device Websocket Server" is enabled.
 
 Start Restim. In settings, enable Buttplug WSDM (Websocket Device Manager) and input the WSDM address. By default, this is `ws://127.0.0.1:54817`. Restart Restim, you should see a few messages in the Intiface Central log indicating the process worked. In Intiface Central, devices tab, you can test simple movement.
+
+> Make sure Restim connects to buttplug over port 54817 (buttplug websocket device manager) and not 12345 (buttplug device control).
 
 You can now connect your buttplug-supported application to Intiface Central (default `ws://127.0.0.1:12345`) and start sending commands.
 
