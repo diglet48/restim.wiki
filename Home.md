@@ -1,6 +1,6 @@
 # Video Sync with Restim
 
-Restim has built-in support for funscripts and several video players. See [[Connecting restim to video player|connect-restim-to-video-player]].
+Restim has built-in support for funscripts and several video players. See [[Connecting Restim to video player|connect-restim-to-video-player]].
 
 
 # Connecting external applications to Restim
@@ -12,10 +12,6 @@ Restim can communicate with various other applications.
 2. Multifunplayer (windows only). Synchronize video with [MultiFunPlayer](https://github.com/Yoooi0/MultiFunPlayer). Useful if you want to sync multiple toys at the same time. Refer to [[MultiFunPlayer setup instructions|mfp-setup]].
 
 3. Direct UDP connection. For use with [ToySerialController](https://github.com/Yoooi0/ToySerialController) for usage in VAM (Virt-A-Mate). See [Post on milovana](https://milovana.com/forum/viewtopic.php?p=346424#p346424) for troubleshooting.
-
-
-Once you managed to connect Restim to one of these applications, 
-the [[quickstart|quickstart]] explains how to customize the signal.  
 
 # Basics
 
