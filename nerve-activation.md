@@ -42,9 +42,9 @@ The pulse width is $\frac{1}{2*f}$.
 
 Three symbols are of note:
 
-$I_0 = 12.8mA$, the rheobase, this is the minimum current to elicit a nerve response for a very wide pulse.
+$I_0 = 11.3mA$, the rheobase, this is the minimum current to elicit a nerve response for a very wide pulse.
 
-$Q_0 = 4.5\mu C$, the minimum charge to elicit a nerve response for a very narrow pulse.
+$Q_0 = 4.0\mu C$, the minimum charge to elicit a nerve response for a very narrow pulse.
 
 $\tau = \frac{Q_0}{I_0} = 355\mu s$, the chronaxie, the time constant.
 

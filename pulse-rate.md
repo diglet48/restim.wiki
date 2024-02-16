@@ -19,7 +19,7 @@ but higher frequencies are also safe if the duty cycle is sufficiently low.
 
 
 These signals are not efficient, they stimulate the nerves are much higher rates than the
-nerves can physically generate action-potentials. 
+nerves can physically generate action-potentials. As a result, energy efficiency is low.
 
 # Pulsed signals 
 
