@@ -38,6 +38,7 @@ I controlled the volume of the test signal until both signals felt equally stron
 
 Left pane contains the test data with a linear fit. 
 Right pane shows the same data with slightly different units.
+The pulse width is $\frac{1}{2*f}$.
 
 Three symbols are of note:
 
@@ -77,17 +78,20 @@ $I_T = I_0 * (1 + \frac{\tau}{\text{pulsewidth}})$ = $28.8mA * (1 + \frac{355\mu
 
 # Energy efficiency
 
-The stimulus energy per pulse attains a minimum value with a pulse width of $1.25\tau$.
-In this case the energy required is 
-$2.46 I_0^2 R \tau $ 
-or 
-$\frac{2.46 Q_0^2 R}{\tau}$.
-(ref 1, equation 4.10 and 4.11).
+Literature (ref 1, equation 4.10 and 4.11) says the stimulus energy reaches a minimum 
+when the pulse width is $1.25\tau$. This does not match my measurements. The image below
+shows the power (in watt) for pulsetrains used in the experiment at the beginning of this page.
 
+![img](images/power_in_watt_wavelets.png)
 
-For stereostim, be aware that the current increases with the frequency. 
-This isn't a problem when using low duty (pulsed/modulated) signals, 
-but the efficiency of high-frequency (>1000hz) continuous waveforms is extremely poor.
+I think literature used measurements on a single isolated nerve, but my tests are performed
+on skin. Skin resistance decreases as the frequency increases. As a result my numbers differ.
+
+This is only applicable to pulsed waveforms. The figure below compares the energy usage of 
+wavelets with those of continuous signals (approximate, signal intensity not exactly equal). 
+Be extremely careful with high frequency continuous signals as you can easily burn yourself.
+
+![img](images/power_in_watt_wavelets_vs_continuous.png)
 
 # Magnitude scaling
 
@@ -174,7 +178,7 @@ to the fat mass and muscles.
 
 In summary, high frequency signals are useful for:
 - Stimulating deeper nerves
-- Stimulating muscles
+- Stimulating muscles (?)
 
 Low frequency signals are useful for:
 - Stimulating nerves close to the surface
