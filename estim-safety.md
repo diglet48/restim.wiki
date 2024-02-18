@@ -1,5 +1,5 @@
 I will preface by saying I am not an expert in electrostim safety. 
-I scourged the internet for resources that might be useful.
+I looked over the internet for various resources in the hope it will be useful.
 
 
 # Electrode corrosion
@@ -51,21 +51,21 @@ Multiple sources refer to diagrams such as these:
 
 ![](images/safe-unsafe-charge-per-phase.png)
 
-The governing equation is $log_10(Q/A) = k - log_10(Q)$ with $Q$ being the charge-per-phase 
-in $\mu C# and $A$ being the electrode area in $cm^2$. Value of $k$ should be chosen between 
+The governing equation is $log_{10}(Q/A) = k - log_{10}(Q)$ with $Q$ being the charge-per-phase 
+in $\mu C$ and $A$ being the electrode area in $cm^2$. Value of $k$ should be chosen between 
 $1.7$ and $2.0$, depending on your safety tolerance.
 
 Running the numbers for a glans loop (surface area = $15 cm^2$) and $k=1.85$ gives a damage
 threshold of $32.6\mu C/phase$. For pulses of $Q_0 = 10\mu C$ this indicates frequencies below
-$623Hz$ result in damage. 
-For pulses $Q_0 = 13.5\mu C$ (highest I've seen in testing for this electrode posotion) 
-the minimum safe frequency is $935Hz$.
+$623\text{Hz}$ result in damage. 
+For pulses $Q_0 = 13.5\mu C$ (highest I've seen in testing for this electrode position) 
+the minimum safe frequency is $935\text{Hz}$.
 
-These calculations suggest we're cutting it quite close.
+These calculations suggest normal e-stim frequencies/intensities are not safe.
 
 ### Relevant equations
 
-maximum safe charge per pulse: $C = \sqrt(10^{k} * A)$ 
+maximum safe charge per pulse: $C = \sqrt{10^{k} * A}$ 
 
 maximum safe pulsewidth: $\text{pulsewidth} = \frac{C - Q_0}{Q_0} * \tau$
 
