@@ -29,8 +29,9 @@ For nerds like me.
 * [[Skin resistance|skin-resistance]] how high is skin resistance? It turns out the answer depends on many factors.
 * [[Threephase effects|threephase-effects]] what are threephase effects? What can we do with N signal generators that we can't do with one? Can we fake threephase effects on hardware with only one signal generator?
 * [[Bits and pieces|bits-and-pieces]] some topics that didn't fit anywhere else.
+* [[E-stim safety|estim-safety]] highly technical information on damage mechanisms.
 
-TODO: electrode placement, safety.
+TODO: electrode placement.
 
 # Hardware stuff
 
