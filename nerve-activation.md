@@ -119,8 +119,8 @@ For electrodes smaller than $1\text{mm}^2$ the signal intensity does not depend 
 For larger electrodes, signal intensity follows a power-law relation with the electrode area.
 The scaling is approx 1/6 for finger and 1/3 for arm. (ref 1, table 7.7). 
 
-If we assume finger stimulation, doubling the area requires $2^\frac{1}{6} = 12%$ 
-more charge for the same signal intensity. In other words, $44%$ lower current density.
+If we assume finger stimulation, doubling the area requires $2^\frac{1}{6} = 12\\%$ 
+more charge for the same signal intensity. In other words, $44\\%$ lower current density.
 This suggests that current or charge is a better measure of signal intensity than current density.
 
 Due to the relatively weak relationship between area and signal intensity, 
@@ -135,8 +135,7 @@ $M = \alpha * I^\beta$
 $\alpha$ is a scaling constant and $\beta$ indicates rate of growth. 
 $\beta$ differs per body part and nerve type, 
 values between 1.5 (leg) and 2.5 (finger) 
-have been observed in literature. (ref 1 figure 7.7). 
-Values for reproductive organs are not known.
+have been observed in literature. (ref 1 figure 7.7).
 
 
 # Monophasic pulse integration
