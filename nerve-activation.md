@@ -64,7 +64,7 @@ Where $I_T$ and $Q_T$ are the threshold current and threshold charge.
 
 Some sources calculate $\tau$ from the minimum voltage instead of current, I think that's a terrible idea. 
 
-# Intensity, pulse width and amplitude.
+# Intensity, pulse width and amplitude
 
 Either $I_0$ or $Q_0$ can be used as a quantity for the amount of nerve activation in a pulse,
 i.e. subjective signal intensity. I prefer using $Q_0$. Here is a calculation example.  
@@ -82,6 +82,17 @@ We want to generate a new pulse with the same subjective intensity but a pulse w
 $Q_T = Q_0 * (1 + \frac{pulsewidth}{\tau}) = 5.77\mu C * (1 + \frac{100\mu s}{355\mu s}) = 13.11\mu C$
 
 The new pulse should deliver $13.11\mu C$ of charge over $100\mu s$, current should be $131mA$.
+
+# Some numbers on pulse intensity
+
+I gathered these numbers during experiments with various size electrodes.
+
+| Effect                                                 | Charge ($Q_0$) |
+|--------------------------------------------------------|----------------|
+| detection threshold                                    | $1\mu C$       |
+| medium strength sensation                              | $4\mu C$       |
+| Pain tolerance                                         | $8 - 13\mu C$  |
+| intense muscle contractions<br>for internal electrodes | $5 - 6\mu C$   |
 
 # Energy efficiency
 
