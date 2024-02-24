@@ -71,15 +71,17 @@ i.e. subjective signal intensity. I prefer using $Q_0$. Here is a calculation ex
 
 We use $\tau = 355\mu s$.
 
-Suppose we have a pulse of $I = 80mA$ and pulse width of $200\mu s$. $Q_T = 200mA * 200\mu s = 40\mu C$.  
+Suppose we have a pulse of $I = 80mA$ and pulse width of $200\mu s$. 
 
-$Q_0 = \frac{Q_T}{(1 + \frac{pulsewidth}{\tau})} = \frac{40\mu C}{1 + \frac{355\mu s}{200\mu s}} = 25.6\mu C$
+$Q_T = 80mA * 200\mu s = 16\mu C$.  
+
+$Q_0 = \frac{Q_T}{(1 + \frac{pulsewidth}{\tau})} = \frac{16\mu C}{1 + \frac{200\mu s}{355\mu s}} = 10.23\mu C$
 
 We want to generate a new pulse with the same subjective intensity but a pulse width of $100\mu s$. 
 
-$Q_T = Q_0 * (1 + \frac{pulsewidth}{\tau}) = 25.6\mu C * (1 + \frac{100\mu s}{355\mu s}) = 32.8\mu C$
+$Q_T = Q_0 * (1 + \frac{pulsewidth}{\tau}) = 5.77\mu C * (1 + \frac{100\mu s}{355\mu s}) = 13.11\mu C$
 
-The new pulse should deliver $32.8\mu C$ of charge over $100\mu s$, current should be $328mA$.
+The new pulse should deliver $13.11\mu C$ of charge over $100\mu s$, current should be $131mA$.
 
 # Energy efficiency
 
