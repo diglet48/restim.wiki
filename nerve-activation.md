@@ -3,6 +3,7 @@ We will discuss:
 * Test setup and measurements for subjective intensity of different pulse widths.
 * The relationship between signal intensity, pulse width and amplitude.
 * Energy efficiency.
+* Electrode size.
 * Magnitude scaling.
 * Monophasic pulse integration.
 * Muscle vs sensory nerve stimulation.
@@ -110,6 +111,20 @@ wavelets with those of continuous signals (approximate, signal intensity not exa
 Be extremely careful with high frequency continuous signals as you can easily burn yourself.
 
 ![img](images/power_in_watt_wavelets_vs_continuous.png)
+
+# Electrode size
+
+For electrodes smaller than $1\text{mm}^2$ the signal intensity does not depend on the electrode area.
+
+For larger electrodes, signal intensity follows a power-law relation with the electrode area.
+The scaling is approx 1/6 for finger and 1/3 for arm. (ref 1, table 7.7). 
+
+If we assume finger stimulation, doubling the area requires $2^\frac{1}{6} = 12%$ 
+more charge for the same signal intensity. In other words, $44%$ lower current density.
+This suggests that current or charge is a better measure of signal intensity than current density.
+
+Due to the relatively weak relationship between area and signal intensity, 
+you don't need to match the size of your electrodes.
 
 # Magnitude scaling
 
