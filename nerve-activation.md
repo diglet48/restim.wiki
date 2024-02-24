@@ -66,15 +66,20 @@ Some sources calculate $\tau$ from the minimum voltage instead of current, I thi
 
 # Intensity, pulse width and amplitude.
 
+Either $I_0$ or $Q_0$ can be used as a quantity for the amount of nerve activation in a pulse,
+i.e. subjective signal intensity. I prefer using $Q_0$. Here is a calculation example.  
+
 We use $\tau = 355\mu s$.
 
-Suppose we have a pulse of $I = 80mA$ and pulse width of $200\mu s$. $I_0$ can be calculated as:
+Suppose we have a pulse of $I = 80mA$ and pulse width of $200\mu s$. $Q_T = 200mA * 200\mu s = 40\mu C$.  
 
-$I_0 = \frac{I_T}{1 + \frac{\tau}{\text{pulsewidth}}} = \frac{80mA}{1 + \frac{355\mu s}{200\mu s}} = 28.8mA$
+$Q_0 = \frac{Q_T}{(1 + \frac{pulsewidth}{\tau})} = \frac{40\mu C}{1 + \frac{355\mu s}{200\mu s}} = 25.6\mu C$
 
-We want to generate a new pulse with the same subjective intensity but a pulse width of $100\mu s$. The current should be:
+We want to generate a new pulse with the same subjective intensity but a pulse width of $100\mu s$. 
 
-$I_T = I_0 * (1 + \frac{\tau}{\text{pulsewidth}})$ = $28.8mA * (1 + \frac{355\mu s}{100\mu s}) = 131mA$
+$Q_T = Q_0 * (1 + \frac{pulsewidth}{\tau}) = 25.6\mu C * (1 + \frac{100\mu s}{355\mu s}) = 32.8\mu C$
+
+The new pulse should deliver $32.8\mu C$ of charge over $100\mu s$, current should be $328mA$.
 
 # Energy efficiency
 
