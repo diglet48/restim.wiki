@@ -119,7 +119,7 @@ electrodes an order of magnitude smaller than what we use.
 
 maximum safe charge per pulse: $C = \sqrt{10^{k} * A}$ 
 
-Charge-per-pulse (sine wave): $\text{current_amplitude} * \frac{1}{2 * \text{frequency}} * \frac{2}{\pi}$
+Charge-per-pulse (sine wave): $\text{current amplitude} * \frac{1}{2 * \text{frequency}} * \frac{2}{\pi}$
 
 maximum safe pulsewidth: $\text{pulsewidth} = \frac{C - Q_0}{Q_0} * \tau$
 
