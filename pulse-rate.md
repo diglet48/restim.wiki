@@ -12,11 +12,6 @@ the carrier frequency.
 
 ![500hz carrier frequency](images/carrier-frequency-audacity.png)
 
-Very low frequencies (particularly DC) can cause electrolysis, which is very bad. 
-Very high frequencies can result in low power efficiency and burns. 
-A frequency between 500hz and 1000hz is a conservative estimate of safe ranges for stereostim, 
-but higher frequencies are also safe if the duty cycle is sufficiently low.
-
 
 These signals are not efficient, they stimulate the nerves are much higher rates than the
 nerves can physically generate action-potentials. As a result, energy efficiency is low.

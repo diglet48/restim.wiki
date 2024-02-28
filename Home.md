@@ -25,7 +25,7 @@ For new users feeling lost.
 For nerds like me.
 
 * [[Nerve activation|nerve-activation]] how does electricity translate to sensations? What is the relationship between signal intensity, pulse width (or carrier frequency) and amplitude? Should we use monophasic or biphasic pulses? How do we bias the signal towards sensory nerve or muscle activation?
-* [[Pulse rate|pulse-rate]] We generated an action-potential, great! How often should the stimulus be repeated? How do we prevent skin burns?
+* [[Pulse rate|pulse-rate]] We generated an action-potential, great! How often should the stimulus be repeated?
 * [[Skin resistance|skin-resistance]] how high is skin resistance? It turns out the answer depends on many factors.
 * [[Threephase effects|threephase-effects]] what are threephase effects? What can we do with N signal generators that we can't do with one? Can we fake threephase effects on hardware with only one signal generator?
 * [[Bits and pieces|bits-and-pieces]] some topics that didn't fit anywhere else.
