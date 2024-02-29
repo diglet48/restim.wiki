@@ -66,6 +66,9 @@ For high-grade stainless steel, the reversible charge storage is approximately $
 To avoid electrode corrosion, the net charge of the complete pulsetrain must never exceed
 this threshold. 
 
+If the pulsetrain exceeds the reversible charge storage, you will get irreversible reactions,
+such as electrode corrosion or hydrogen generation.
+
 Low-grade materials might corrode even without any electricity.
 
 Source: Electrical stimulation of excitable tissue: design of efficacious and safe protocols  
@@ -105,11 +108,16 @@ The governing equation is $log_{10}(Q/A) = k - log_{10}(Q)$ with $Q$ being the c
 in $\mu C$ and $A$ being the electrode area in $\text{cm}^2$. Value of $k$ should be chosen between 
 $1.7$ and $2.0$, depending on your safety tolerance.
 
-Running the numbers for a glans loop (surface area = $15 \text{cm}^2$) and $k=1.85$ gives a damage
-threshold of $32.6\mu C/\text{phase}$. For pulses of $Q_0 = 10\mu C$ this indicates frequencies below
-$623\text{Hz}$ result in damage. 
-For pulses $Q_0 = 13.5\mu C$ (highest I've seen in testing for this electrode position) 
-the minimum safe frequency is $935\text{Hz}$.
+For a glans loop ($15 \text{cm}^2$), $k=1.85$ gives a damage
+threshold of $32.6\mu C/\text{phase}$. 
+The highest signal intensity I saw for this electrode position is 
+$Q_0 = 13.5\mu C$, this suggests a minimum safe carrier frequency of $935\text{Hz}$.
+
+For a sheet of omega rubber ($9 \text{cm}^2$) placed on the shaft, $k=1.85$ gives a damage
+threshold of $25.4\mu C/\text{phase}$.
+The highest signal intensity I saw for this electrode position is 
+$Q_0 = 14.8\mu C$, this suggests a minimum safe carrier frequency of $1996\text{Hz}$.
+
 
 These calculations suggest normal e-stim frequencies/intensities are not safe.
 We're not sure if these equations are applicable since all data in literature is based on
@@ -117,11 +125,11 @@ electrodes an order of magnitude smaller than what we use.
 
 ### Relevant equations
 
-maximum safe charge per pulse: $C = \sqrt{10^{k} * A}$ 
+maximum safe charge per pulse: $Q_{max} = \sqrt{10^{k} * A}$ 
 
 Charge-per-pulse (sine wave): $\text{current amplitude} * \frac{1}{2 * \text{frequency}} * \frac{2}{\pi}$
 
-maximum safe pulsewidth: $\text{pulsewidth} = \frac{C - Q_0}{Q_0} * \tau$
+maximum safe pulsewidth: $\text{pulsewidth} = \frac{Q_{max} - Q_0}{Q_0} * \tau$
 
 minimum safe frequency: $\frac{1}{2 * \text{pulsewidth}}$ (sine waves).
 
