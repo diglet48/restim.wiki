@@ -104,8 +104,10 @@ Multiple sources refer to diagrams such as these:
 
 ![](images/safe-unsafe-charge-per-phase.png)
 
-The governing equation is $log_{10}(Q/A) = k - log_{10}(Q)$ with $Q$ being the charge-per-phase 
-in $\mu C$ and $A$ being the electrode area in $\text{cm}^2$. Value of $k$ should be chosen between 
+The governing equation is $log_{10}(Q/A) = k - log_{10}(Q)$ or $k = log_{10}(\frac{Q^2}{A})$
+with $Q$ being the charge-per-phase in $\mu C$
+and $A$ being the electrode area in $\text{cm}^2$. 
+Value of $k$ should be chosen between 
 $1.7$ and $2.0$, depending on your safety tolerance.
 
 For a glans loop ($15 \text{cm}^2$), $k=1.85$ gives a damage
@@ -121,7 +123,10 @@ $Q_0 = 14.8\mu C$, this suggests a minimum safe carrier frequency of $1996\text{
 
 These calculations suggest normal e-stim frequencies/intensities are not safe.
 We're not sure if these equations are applicable since all data in literature is based on
-electrodes an order of magnitude smaller than what we use.
+electrodes an order of magnitude smaller than what we use. 
+I have anecdotal evidence from my own experiments where signals with $k=2$ to $k=2.3$ result 
+in skin irritation lasting about a week. Lower intensity signals such as $k=1.7$ do not. 
+These results suggest the findings in literature are applicable to larger electrode surfaces.   
 
 ### Relevant equations
 

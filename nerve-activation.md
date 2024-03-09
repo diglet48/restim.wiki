@@ -43,14 +43,15 @@ The pulse width is $\frac{1}{2*f}$.
 
 Three symbols are of note:
 
-$I_0 = 11.3mA$, the rheobase, this is the minimum current to elicit a nerve response for a very wide pulse.
+$I_0 = 11.3mA$, the rheobase, this is the minimum current to elicit this nerve response for a very wide pulse.
 
-$Q_0 = 4.0\mu C$, the minimum charge to elicit a nerve response for a very narrow pulse.
+$Q_0 = 4.0\mu C$, the minimum charge to elicit this nerve response for a very narrow pulse.
 
 $\tau = \frac{Q_0}{I_0} = 355\mu s$, the chronaxie, the time constant.
 
-Although $I_0$ and $Q_0$ vary wildly depending on electrode setup and signal intensity, 
-the value of $\tau$ is relatively constant. 
+$I_0$ and $Q_0$ are useful (and equivalent) measures of signal intensity, I prefer using $Q_0$.
+The value of $tau$ isn't a constant, but depends a bit on nerve type, electrode placement, 
+and such. But for most purposes a constant is a pretty good approximation.
 
 To estimate the value of $\tau$ you don't need to trace the entire strength-duration curve,
 only data from one short pulse and one long pulse is needed.
@@ -61,7 +62,8 @@ $I_T = I_0 * (1 + \frac{\tau}{pulsewidth})$
 
 $Q_T = Q_0 * (1 + \frac{pulsewidth}{\tau})$
 
-Where $I_T$ and $Q_T$ are the threshold current and threshold charge.
+Where $I_T$ and $Q_T$ are the threshold current and threshold charge, i.e. 
+the electrical current/charge actually in the pulse.
 
 Some sources calculate $\tau$ from the minimum voltage instead of current, I think that's a terrible idea. 
 
