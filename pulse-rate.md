@@ -28,25 +28,61 @@ rapid energy depletion.
 
 Most commercial devices use square pulses.
 
-
 How fast should we fire these bursts?
-When firing slow bursts of 1-10hz most nerves will have recovered every time we send a burst, 
-this results in spiky nerve activation and will feel painful.
-If we fire a bit faster at 50hz, not all nerves will have recovered but this
-makes the firing pattern less spiky, the signal will feel smoother. 
-Image below gives experimental data.
 
-![amplitude modulation nerve activation distribution](images/modulation-nerve-activation-distribution.png)  
-https://www.frontiersin.org/articles/10.3389/fnins.2018.00783/full
+If we fire bursts very slowly,
+most nerves will have recovered in time for each burst.
+The brain will interpret each burst as a separate event and this will feel
+like consistent low-frequency vibration. 
+This happens below 30-35hz.
 
-If we fire too fast, the electricity starts to mess with the recovery process of the
-neurons and this results in a decrease in neuron firing rate. 
-We believe the firing rate that results in the maximum nerve activation is slightly below 100hz. 
-Therefore, frequencies below 100hz are preferred.
+If bursts are fired faster, but not quite fast enough to feel fully smooth,
+the vibration will feel more random. In literature this is known as 
+flutter. 
 
-In my testing, pulse frequencies around 10hz feel really rough and not pleasurable. 
-50hz feels very smooth, 100hz feels a bit smoother, but not much. 
-Some individuals prefer a slightly rough signal in the 30-40hz range.
+Around 55-65hz, the bursts will merge together and it will feel fully
+smooth.
+The critical timing appears to be related to the length of silence 
+between the bursts, not the burst frequency.
+
+If we fire bursts even faster, the nerve endings directly under the
+electrode surface will hit their maximum firing rate. This occurs
+around 100-200hz stimulation. It is thought that stimulating at this higher 
+rate activates nerves in a larger area compared to lower frequency 
+stimulation at normalized intensity.
+It is currently not known if this affects the sensation. 
+
+
+
+
+A smoother feeling waveform does not always feel better. One time I tested
+80hz vs 40hz pulses. The 80hz pulsetrain was smoother, but it also 
+felt a bit harsh and slightly painfully, the lower frequency waveform was
+more gentle and arousing at similar perceived volume. 
+Test to see what works for you.
+
+
+Below is supportive data.
+
+![pulse frequency intensity](images/pulse-frequency-intensity.png)  
+Intensity of various pulse frequencies, experiments performed by myself.
+Breakpoints around 35hz and 55hz clearly visible. 
+I found transition point from 'vibration' to 'smooth' around 55hz. 
+Also note that energy efficiency decreased rapidly at higher frequencies.
+
+This paper has a very different methodology but finds similar breakpoints for frequency discrimination. This paper suggests that everything that happens withing the 'burst duration' of 10-25ms is merged together. 
+[Temporal patterns in electrical nerve stimulation: Burst gap code shapes tactile frequency perception](https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0237440#pone.0237440.ref005)
+
+The following paper has data on instrumented rat brains
+showing that 100hz and 200hz stimulation results similar nerve activation
+for individual nerves. This shows an upper limit in the activation rate of
+individual nerves.
+[Axonal Stimulations With a Higher Frequency Generate More Randomness in Neuronal Firing Rather Than Increase Firing Rates in Rat Hippocampus](https://www.frontiersin.org/articles/10.3389/fnins.2018.00783/full)  
+
+Finally, this paper has data on primates showing that activation rate 
+(spike count) of a group of nerves increases all the way until 1000hz.
+[A computational model that predicts behavioral sensitivity to intracortical microstimulation](https://pubmed.ncbi.nlm.nih.gov/27977419/) 
+
 
 Restim offers various ways to control the modulation shape. This needs additional research.
 

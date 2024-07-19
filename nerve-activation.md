@@ -20,7 +20,15 @@ once the potential reaches the activation threshold an action-potential is gener
 For short pulses, the charge (in Coulomb) injected in the cell is 
 the fundamental quantity defining stimulus potential.
 
-Sodium-potassium pumps work continuously to maintain the cell potential.
+While charge is being injected in the cell, the cell works to restore
+the charge balance back to neutral. This called the cell leakage.
+The slower we inject change (longer pulse width), the more charge is lost.
+As a result wider pulses need to inject more charge to reach 
+activation threshold.
+
+Below I will perform an experiment to measure the leakage.
+With this information, we can easily generate narrow and wide pulses
+with the same subjective intensity.
 
 Once an action-potential is generated, the cell needs some rest time. This is not investigated further on this page.
 
@@ -231,6 +239,10 @@ opposite of the physiological case where the smallest motor units are recruited 
 >
 > From Electrical stimulation of excitable tissue: design of
 efficacious and safe protocols
+
+
+This paper also looks useful: Electrical stimulation of mechanoreceptors
+https://iopscience.iop.org/article/10.1088/1742-6596/332/1/012044/pdf
 
 
 # References
