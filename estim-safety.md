@@ -132,7 +132,7 @@ These results suggest the findings in literature are applicable to larger electr
 
 maximum safe charge per pulse: $Q_{max} = \sqrt{10^{k} * A}$ 
 
-Charge injected per pulse: $\frac{\text{current amplitude}}{\test{frequency} * \pi}$.
+Charge injected per pulse: $\frac{\text{current amplitude}}{\text{frequency} * \pi}$.
 
 maximum safe pulsewidth: $\text{pulsewidth} = \frac{Q_{max} - Q_0}{Q_0} * \tau$
 
