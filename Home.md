@@ -2,10 +2,9 @@
 
 Restim has built-in support for funscripts and several video players. See [[Connecting Restim to video player|connect-restim-to-video-player]].
 
-
 # Connecting external applications to Restim
 
-Restim can communicate with various other applications.
+Restim can be controlled from third-party applications.
 
 1. Buttplug. Synchronize video with [ScriptPlayer](https://github.com/FredTungsten/ScriptPlayer) or [FapTap.net](https://faptap.net). Synchronize games with estim with any buttplug-compatible game. Refer to the [[Buttplug setup instructions|buttplug-setup]].
 
@@ -24,7 +23,8 @@ For new users feeling lost.
 
 For nerds like me.
 
-* [[Nerve activation|nerve-activation]] how does electricity translate to sensations? What is the relationship between signal intensity, pulse width (or carrier frequency) and amplitude? Should we use monophasic or biphasic pulses? How do we bias the signal towards sensory nerve or muscle activation?
+* [[Glossary|glossary]] Just to make sure we're on the same page.
+* [[Nerve activation|nerve-activation]] how does electricity activate nerves? What is the relationship between signal intensity, pulse width (or carrier frequency) and amplitude? Should we use monophasic or biphasic pulses? How do we bias the signal towards targeting a specific nerve type?
 * [[Pulse rate|pulse-rate]] We generated an action-potential, great! How often should the stimulus be repeated?
 * [[Skin resistance|skin-resistance]] how high is skin resistance? It turns out the answer depends on many factors.
 * [[Threephase effects|threephase-effects]] what are threephase effects? What can we do with N signal generators that we can't do with one? Can we fake threephase effects on hardware with only one signal generator?
@@ -36,6 +36,7 @@ TODO: electrode placement.
 # Hardware stuff
 
 * [[Stimbox measurements|stimbox]]
+* [[Commercial stim hardware|commercial-hardware]]. Some thoughts on the 2B and MK-312, and the way forward...
 
 # Research notes
 

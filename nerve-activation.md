@@ -30,7 +30,9 @@ Below I will perform an experiment to measure the leakage.
 With this information, we can easily generate narrow and wide pulses
 with the same subjective intensity.
 
-Once an action-potential is generated, the cell needs some rest time. This is not investigated further on this page.
+Once an action-potential is generated, the cell needs some rest time. 
+Activating various nerve cells over a certain time period can result in a specific sensation. 
+This is not investigated further on this page. 
 
 
 # Test setup and basic equations

@@ -6,27 +6,13 @@ Restim can receive commands from buttplug, this requires some manual configurati
 
 Download [Intiface Central](https://intiface.com/central/)
 
-Browse to the Intiface Central configuration directory. On windows, this directory is located in `C:\Users\[UserName]\AppData\Roaming\com.nonpolynomial\intiface_central\config\`. Create a new file `buttplug-user-device-config.json` with the following contents. 
+Make sure "device websocket server" is turned on.
 
-```
-{
-  "version": {
-    "major": 2,
-    "minor": 6
-  },
-  "user-configs": {
-    "specifiers": {
-      "tcode-v03": {
-        "websocket": {
-          "names": ["restim"]
-        }
-      }
-    }
-  }
-}
-```
+![intiface screenshot](images/intiface-setup-2.png)
 
-Start Intiface Central. Make sure "Device Websocket Server" is enabled.
+Go to the device tab, add a new device with protocol "tcode-v03" and name "restim".
+
+![intiface screenshot](images/intiface-setup.png)
 
 Start Restim. In settings, enable Buttplug WSDM (Websocket Device Manager) and input the WSDM address. By default, this is `ws://127.0.0.1:54817`. Restart Restim, you should see a few messages in the Intiface Central log indicating the process worked. In Intiface Central, devices tab, you can test simple movement.
 

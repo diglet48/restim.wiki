@@ -113,15 +113,15 @@ $1.7$ and $2.0$, depending on your safety tolerance.
 For a glans loop ($15 \text{cm}^2$), $k=1.85$ gives a damage
 threshold of $32.6\mu C/\text{phase}$. 
 The highest signal intensity I saw for this electrode position is 
-$Q_0 = 13.5\mu C$, this suggests a minimum safe carrier frequency of $935\text{Hz}$.
+$Q_0 = 13.5\mu C$, this suggests a minimum safe carrier frequency of $995\text{Hz}$.
 
 For a sheet of omega rubber ($9 \text{cm}^2$) placed on the shaft, $k=1.85$ gives a damage
 threshold of $25.4\mu C/\text{phase}$.
 The highest signal intensity I saw for this electrode position is 
-$Q_0 = 14.8\mu C$, this suggests a minimum safe carrier frequency of $1996\text{Hz}$.
+$Q_0 = 14.8\mu C$, this suggests a minimum safe carrier frequency of $1966\text{Hz}$.
 
 
-These calculations suggest normal e-stim frequencies/intensities are not safe.
+The calculations suggest normal e-stim frequencies/intensities are not safe.
 We're not sure if these equations are applicable since all data in literature is based on
 electrodes an order of magnitude smaller than what we use. 
 I have anecdotal evidence from my own experiments where signals with $k=2$ to $k=2.3$ result 
@@ -132,7 +132,7 @@ These results suggest the findings in literature are applicable to larger electr
 
 maximum safe charge per pulse: $Q_{max} = \sqrt{10^{k} * A}$ 
 
-Charge-per-pulse (sine wave): $\text{current amplitude} * \frac{1}{2 * \text{frequency}} * \frac{2}{\pi}$
+Charge injected per pulse: $\frac{\text{current amplitude}}{\test{frequency} * \pi}$.
 
 maximum safe pulsewidth: $\text{pulsewidth} = \frac{Q_{max} - Q_0}{Q_0} * \tau$
 
