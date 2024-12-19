@@ -104,39 +104,34 @@ Multiple sources refer to diagrams such as these:
 
 ![](images/safe-unsafe-charge-per-phase.png)
 
-The governing equation is $log_{10}(Q/A) = k - log_{10}(Q)$ or $k = log_{10}(\frac{Q^2}{A})$
+The governing equation is $log_{10}(Q/A) = k - log_{10}(Q)$ or equivalently $k = log_{10}(\frac{Q^2}{A})$
 with $Q$ being the charge-per-phase in $\mu C$
 and $A$ being the electrode area in $\text{cm}^2$. 
 Value of $k$ should be chosen between 
 $1.7$ and $2.0$, depending on your safety tolerance.
 
-For a glans loop ($15 \text{cm}^2$), $k=1.85$ gives a damage
-threshold of $32.6\mu C/\text{phase}$. 
-The highest signal intensity I saw for this electrode position is 
-$Q_0 = 13.5\mu C$, this suggests a minimum safe carrier frequency of $995\text{Hz}$.
+For a glans loop ($15 \text{cm}^2$), $k=1.7$ gives a damage
+threshold of $27.4\mu C/\text{phase}$.
+The maximum signal intensity I ever observed for this electrode is $6.6\mu C/\text{phase}$.
+This suggests the carrier frequency should be at least $446\text{hz}$ to fall in the "safe" region.
 
-For a sheet of omega rubber ($9 \text{cm}^2$) placed on the shaft, $k=1.85$ gives a damage
-threshold of $25.4\mu C/\text{phase}$.
-The highest signal intensity I saw for this electrode position is 
-$Q_0 = 14.8\mu C$, this suggests a minimum safe carrier frequency of $1966\text{Hz}$.
+For a sheet of omega rubber ($9 \text{cm}^2$) placed on the shaft, $k=1.7$ gives a damage
+threshold of $21.2\mu C/\text{phase}$.
+The highest signal intensity I saw for this electrode position is $Q_0 = 7.4\mu C$.
+This suggests the carrier frequency should be at least $755\text{hz}$ to fall in the "safe" region.
 
-
-The calculations suggest normal e-stim frequencies/intensities are not safe.
-We're not sure if these equations are applicable since all data in literature is based on
-electrodes an order of magnitude smaller than what we use. 
-I have anecdotal evidence from my own experiments where signals with $k=2$ to $k=2.3$ result 
-in skin irritation lasting about a week. Lower intensity signals such as $k=1.7$ do not. 
-These results suggest the findings in literature are applicable to larger electrode surfaces.   
+For the sheet of $9 \text{cm}^2$ omega rubber,
+I've found that signals $k=1.4$ result in 1-2 days of skin irritation,
+signals $k=1.10$ result in a few hours of skin irritation.
+Lower values generally do not result in skin irritation.
+This suggests that charge-per-pulse is an important variable for explaining skin irritation.
+More testing is needed to confirm this finding.
 
 ### Relevant equations
 
-maximum safe charge per pulse: $Q_{max} = \sqrt{10^{k} * A}$ 
+maximum safe charge per pulse: $Q_{max} = \sqrt{10^{k} * A}$
 
-Charge injected per pulse: $\frac{\text{current amplitude}}{\text{frequency} * \pi}$.
-
-maximum safe pulsewidth: $\text{pulsewidth} = \frac{Q_{max} - Q_0}{Q_0} * \tau$
-
-minimum safe frequency: $\frac{1}{2 * \text{pulsewidth}}$ (sine waves).
+minimum safe frequency: $f = \frac{-Q_0}{2 * \tau * (Q_0 - Q_{max})}$.
 
 $Q_0$ is a measure of signal intensity and $\tau$ a property of the nerves.
 These can be calculated with the equations from [nerve activation](nerve-activation.md)

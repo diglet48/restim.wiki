@@ -57,44 +57,35 @@ $I_0 = 11.3mA$, the rheobase, this is the minimum current to elicit this nerve r
 
 $Q_0 = 4.0\mu C$, the minimum charge to elicit this nerve response for a very narrow pulse.
 
-$\tau = \frac{Q_0}{I_0} = 355\mu s$, the chronaxie, the time constant.
+$\tau = \frac{Q_0}{I_0} = 355\mu s$, the chronaxie, the time constant of the nerves.
 
-$I_0$ and $Q_0$ are useful (and equivalent) measures of signal intensity, I prefer using $Q_0$.
-The value of $tau$ isn't a constant, but depends a bit on nerve type, electrode placement, 
+$I_0$ and $Q_0$ are measures of nerve activation, or subjective signal strength.
+I prefer using $Q_0$.
+
+The value of $\tau$ isn't a constant, but depends a bit on nerve type, electrode placement,
 and such. But for most purposes a constant is a pretty good approximation.
 
 To estimate the value of $\tau$ you don't need to trace the entire strength-duration curve,
 only data from one short pulse and one long pulse is needed.
 
-The following equations are useful later:
+Some sources calculate $\tau$ from the minimum voltage instead of current, I think that's a terrible idea.
+
+# Some useful equations
+
+$I_T$ and $Q_T$ indicate the signal amplitude and total charge in the pulse
+(not taking into account the cell leakage). These are called the
+threshold current and charge.
 
 $I_T = I_0 * (1 + \frac{\tau}{pulsewidth})$
 
 $Q_T = Q_0 * (1 + \frac{pulsewidth}{\tau})$
 
-Where $I_T$ and $Q_T$ are the threshold current and threshold charge, i.e. 
-the electrical current/charge actually in the pulse.
+Maximum charge for sine wave: $\frac{\text{current amplitude}}{\text{frequency} * \pi * 2}$ (charge balance oscillates between -charge and +charge).
 
-Some sources calculate $\tau$ from the minimum voltage instead of current, I think that's a terrible idea. 
+If you want to generate two pulses at different pulse widths but same
+subjective intensity, you can use this formula.
 
-# Intensity, pulse width and amplitude
-
-Either $I_0$ or $Q_0$ can be used as a quantity for the amount of nerve activation in a pulse,
-i.e. subjective signal intensity. I prefer using $Q_0$. Here is a calculation example.  
-
-We use $\tau = 355\mu s$.
-
-Suppose we have a pulse of $I = 80mA$ and pulse width of $200\mu s$. 
-
-$Q_T = 80mA * 200\mu s = 16\mu C$.  
-
-$Q_0 = \frac{Q_T}{(1 + \frac{pulsewidth}{\tau})} = \frac{16\mu C}{1 + \frac{200\mu s}{355\mu s}} = 10.23\mu C$
-
-We want to generate a new pulse with the same subjective intensity but a pulse width of $100\mu s$. 
-
-$Q_T = Q_0 * (1 + \frac{pulsewidth}{\tau}) = 5.77\mu C * (1 + \frac{100\mu s}{355\mu s}) = 13.11\mu C$
-
-The new pulse should deliver $13.11\mu C$ of charge over $100\mu s$, current should be $131mA$.
+$amplitude_1 * (\frac{\tau}{pulsewidth_2} + 1) = amplitude_2 * (\frac{\tau}{pulsewidth_1} + 1)$
 
 # Some numbers on pulse intensity
 
@@ -102,10 +93,11 @@ I gathered these numbers during experiments with various size electrodes.
 
 | Effect                                                 | Charge ($Q_0$) |
 |--------------------------------------------------------|----------------|
-| detection threshold                                    | $1\mu C$       |
-| medium strength sensation                              | $4\mu C$       |
-| Pain tolerance                                         | $8 - 13\mu C$  |
-| intense muscle contractions<br>for internal electrodes | $5 - 6\mu C$   |
+| detection threshold                                    | $0.5\mu C$     |
+| medium strength sensation                              | $2\mu C$       |
+| cum                                                    | $3 - 4\mu C$   |
+| Pain tolerance                                         | $4 - 7\mu C$   |
+| intense muscle contractions<br>for internal electrodes | $2.5 - 3\mu C$ |
 
 # Energy efficiency
 
@@ -128,7 +120,7 @@ Be extremely careful with high frequency continuous signals as you can easily bu
 
 For electrodes smaller than $1\text{mm}^2$ the signal intensity does not depend on the electrode area.
 
-For larger electrodes, signal intensity follows a power-law relation with the electrode area.
+For larger electrodes, perception/pain tolerance threshold follows a power-law relation with the electrode area.
 The scaling is approx 1/6 for finger and 1/3 for arm. (ref 1, table 7.7). 
 
 If we assume finger stimulation, doubling the area requires $2^\frac{1}{6} = 12\\%$ 
