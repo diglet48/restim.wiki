@@ -33,15 +33,14 @@ For nerds like me.
 
 TODO: electrode placement.
 
+# Software
+
+For people interested in the math behind signal generation.
+
+* [[Software basics|software-basics]] The basic concepts about signal generation and calibration.
+* [[Software algos|software-algos]] Different versions of the Restim signal generation algorithm.
+
 # Hardware stuff
 
 * [[Stimbox measurements|stimbox]]
 * [[Commercial stim hardware|commercial-hardware]]. Some thoughts on the 2B and MK-312, and the way forward...
-
-# Research notes
-
-For developers.
-
-* [[Technical documentation|technical-documentation]]
-* [[Hardware calibration|hardware-calibration]]
-
