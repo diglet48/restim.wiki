@@ -43,7 +43,7 @@ Where $T_{P2C}$ is the potential to channel matrix [described here](multi-phase-
 These equations can be easily extended to arbitrary numbers of phases.
 
 
-The hard part is $P_1, P_2, ...$ plane such the magnitude
+The hard part is: how do we find points $P_1, P_2, ...$ such that the magnitude
 of the points equal the desired signal intensity and all points sum to 0. 
 Fortunately, there exists an exact algorithm for three-phase:
 
