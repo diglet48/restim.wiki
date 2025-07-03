@@ -134,7 +134,7 @@ maximum safe charge per pulse: $Q_{max} = \sqrt{10^{k} * A}$
 minimum safe frequency: $f = \frac{-Q_0}{2 * \tau * (Q_0 - Q_{max})}$.
 
 $Q_0$ is a measure of signal intensity and $\tau$ a property of the nerves.
-These can be calculated with the equations from [nerve activation](nerve-activation.md)
+These can be calculated with the equations from [nerve activation](nerve-activation)
 
 
 # Ventricular Fibrillation

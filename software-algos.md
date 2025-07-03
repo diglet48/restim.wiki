@@ -15,7 +15,7 @@ conditions:
 
 $$\begin{align}
 p_1, p_2, ... p_n &= \text{projected points} \\  
-\text{electrode}\  n \ \text{amplitude} &= |p_n| \\  
+|p_n| &= \text{electrode}\  n \ \text{amplitude} \\  
 p_1 + p_2 + ... p_n &= 0
 \end{align}$$
 
@@ -39,11 +39,13 @@ $$\left[\begin{matrix}
 \end{matrix}\right]
 $$
 
-Where $T_{P2C}$ is the potential to channel matrix [described here](multi-phase-equivalent-circuits). 
+The middle matrix contains the coordinates of the projected points.
+
+$T_{P2C}$ is the potential to channel matrix [described here](multi-phase-equivalent-circuits). 
 These equations can be easily extended to arbitrary numbers of phases.
 
 
-The hard part is $P_1, P_2, ...$ plane such the magnitude
+The hard part is to project $P_1, P_2, ...$ on the 2D plane such the magnitude
 of the points equal the desired signal intensity and all points sum to 0. 
 Fortunately, there exists an exact algorithm for three-phase:
 
