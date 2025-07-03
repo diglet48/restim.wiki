@@ -4,9 +4,9 @@ I looked over the internet for various resources in the hope it will be useful.
 
 There are various pathways to estim-induced nerve damage:
 * Thermal burns. Electricity causes heat. Heat results in 'ordinary' burns.
-* Electrochemical. Can cause electrode corrosion, as well as various other damage mechanisms.
+* Electrochemical. Broad category including electrode corrosion and exceeding cell activation thresholds.
 * Ventricular Fibrillation. Current through the heart can cause issues.
-* Electroporation. Above certain thresholds, the cells fall apart.
+* Electroporation. Above certain voltage thresholds, the cells fall apart.
 
 
 # Thermal burns
@@ -38,14 +38,18 @@ If you suspect thermal injuries, you can try these things:
 * Measure the skin temperature during/after stimming to confirm you are dealing with heat-induced damage.
 * Use higher quality electrodes, lower electrode-tissue resistance reduces heat.
 * Don't stim for too long, especially when trying new electrode configurations.
-* Try pulsed waveforms. These easily are 5x more power efficient than continuous.
-* If using continuous waveforms, try lower-frequency waveforms. These are more power efficient.
-* When using 312/2B, reduce pulse frequency.
+* Specific advice for 'stereostim' devices:
+  * Use 'pulse based' waveform generation for higher power efficiency.
+  * Use frequency modulation / amplitude modulation for higher power efficiency.
+  * If that's not an option, use lower carrier frequency.
+* Specific advice for pulse based devices:
+  * Reduce the pulse frequency, especially if the pulse frequency is above 100hz.
+  * Use higher amplitude, lower pulse width pulses.
 
 # Electrochemical
 
-Electrochemical damage can be caused in many ways. The root cause is usually poor materials, 
-unbalanced waveforms, or inefficient waveforms injecting too much charge. 
+Electrochemical damage refers to damage caused by electrode corrosion or chemical instability
+of body material in the presence of electricity. 
 
 ## Homemade lube
 
@@ -57,7 +61,7 @@ after table salt was replaced with additive-free sea salt.
 ## Electrode corrosion
 
 At the tissue-electrode interface, chemical reactions occur in order to transfer electric charge
-into the skin. Under normal conditions with good quality materials and balanced waveforms, 
+to the skin. Under normal conditions with good quality materials and balanced waveforms, 
 these byproducts are either harmless or quickly reversed. 
 However, when using unstable materials or unbalanced waveforms the electrode 
 material can corrode and toxic byproducts can enter the skin.
@@ -69,13 +73,14 @@ this threshold.
 If the pulsetrain exceeds the reversible charge storage, you will get irreversible reactions,
 such as electrode corrosion or hydrogen generation.
 
-Low-grade materials might corrode even without any electricity.
+Low-grade materials, such as chrome-plated steel common in budget electrodes, 
+will corrode and release toxic chemicals even without any electricity.
 
 Source: Electrical stimulation of excitable tissue: design of efficacious and safe protocols  
 By Daniel R. Merrill, Marom Bikson, John G.R. Jefferys  
 [Download link](https://scholar.google.com/scholar?hl=nl&as_sdt=2005&sciodt=0%2C5&cites=10867594465599094979&scipsc=&q=Electrical+stimulation+of+excitable+tissue%3A+design+of+efficacious+and+safe+protocols&btnG=)
 
-## Other chemical tissue damage
+## Stimulation induced tissue damage
 
 One source says:
 
@@ -121,11 +126,11 @@ The highest signal intensity I saw for this electrode position is $Q_0 = 7.4\mu 
 This suggests the carrier frequency should be at least $755\text{hz}$ to fall in the "safe" region.
 
 For the sheet of $9 \text{cm}^2$ omega rubber,
-I've found that signals $k=1.4$ result in 1-2 days of skin irritation,
+I've found that signals $k=1.4$ result in 1-2 days of skin irritation, 
+repeated exposure of such signal can cause what looks like thermal burns slightly under the skin, 
+which will take a few days to surface.
 signals $k=1.10$ result in a few hours of skin irritation.
 Lower values generally do not result in skin irritation.
-This suggests that charge-per-pulse is an important variable for explaining skin irritation.
-More testing is needed to confirm this finding.
 
 ### Relevant equations
 
@@ -139,7 +144,19 @@ These can be calculated with the equations from [nerve activation](nerve-activat
 
 # Ventricular Fibrillation
 
-My advice is to avoid electrodes across the chest. If you want to know the details read this source:
+Electricity through the heart can affect the heart rythem, known as ventricular fibrillation.
+
+Common advice is to only use electrodes below the waist, to avoid currents near the heart altogether.
+
+For practitioners of nipple stim, common advice is to use one channel per nipple and a device 
+with isolated channels, again to avoid current through the chest cavity.
+
+Although the risk of ventricular fibrillation through normal estim signals appears to be quite overblown,
+those who put electrodes close to the chest should ensure that the signals fall in safe area
+not only during normal operation of the device, but also during device hardware failure.
+
+My advice is to avoid electrodes near the chest. 
+If you want to do your own research, this source is helpful:
 
 Applied Bioelectricity - From Electrical Stimulation to Electropathology.
 
