@@ -26,6 +26,8 @@ The slower we inject change (longer pulse width), the more charge is lost.
 As a result wider pulses need to inject more charge to reach 
 activation threshold.
 
+![simple](images/simple-pulse-overview.png)
+
 Below I will perform an experiment to measure the leakage.
 With this information, we can easily generate narrow and wide pulses
 with the same subjective intensity.
@@ -110,7 +112,8 @@ shows the power (in watt) for pulsetrains used in the experiment at the beginnin
 I think literature used measurements on a single isolated nerve, but my tests are performed
 on skin. Skin resistance decreases as the frequency increases. As a result my numbers differ.
 
-This is only applicable to pulsed waveforms. The figure below compares the energy usage of 
+The improved energy efficiency with higher frequencies only exists with pulsed waveforms. 
+The figure below compares the energy usage of 
 wavelets with those of continuous signals (approximate, signal intensity not exactly equal). 
 Be extremely careful with high frequency continuous signals as you can easily burn yourself.
 
@@ -219,6 +222,7 @@ In summary, high frequency signals are useful for:
 Low frequency signals are useful for:
 - Stimulating nerves close to the surface
 
+Not much is known about practical implications.
 
 # Selective activation
 
