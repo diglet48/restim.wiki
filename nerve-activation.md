@@ -243,6 +243,16 @@ This paper also looks useful: Electrical stimulation of mechanoreceptors
 https://iopscience.iop.org/article/10.1088/1742-6596/332/1/012044/pdf
 
 
+# Blocking effects
+
+Specific waveforms can exhaust the nerves ability to fire, which may be useful
+for highly targeted sensations. However, this technique seems impractical
+for usage in typical stim setups.
+
+[Reversible Nerve Conduction Block Using Kilohertz Frequency Alternating Current](https://pmc.ncbi.nlm.nih.gov/articles/PMC3834124/)
+
+
+
 # References
 
 1. Applied Bioelectricity - From Electrical Stimulation to Electropathology, Chapter 4.

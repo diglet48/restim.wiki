@@ -67,10 +67,11 @@ Below is supportive data.
 ![pulse frequency intensity](images/pulse-frequency-intensity.png)  
 Intensity of various pulse frequencies, experiments performed by myself.
 Breakpoints around 35hz and 55hz clearly visible. 
-I found transition point from 'vibration' to 'smooth' around 55hz. 
-Also note that energy efficiency decreased rapidly at higher frequencies.
+I found transition point from 'vibration' to 'smooth' around 55hz.
 
-This paper has a very different methodology but finds similar breakpoints for frequency discrimination. This paper suggests that everything that happens withing the 'burst duration' of 10-25ms is merged together. 
+This paper has a very different methodology but finds similar breakpoints
+for frequency discrimination. This paper suggests that everything that
+happens withing the 'burst duration' of 10-25ms is merged together. 
 [Temporal patterns in electrical nerve stimulation: Burst gap code shapes tactile frequency perception](https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0237440#pone.0237440.ref005)
 
 The following paper has data on instrumented rat brains

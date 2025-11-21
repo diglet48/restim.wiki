@@ -62,3 +62,8 @@ Differences in electrode placement and nerve sensitivity make scripting very dif
 Restim uses a calibration process to correct for these difficulties, 
 when writing scripts for Restim you can assume each pad has identical 
 area and nerve sensitivity.
+
+
+# Additional reading
+
+[Channel-hopping during surface electrical neurostimulation elicits selective, comfortable, distally referred sensations](https://iopscience.iop.org/article/10.1088/1741-2552/abf28c)
