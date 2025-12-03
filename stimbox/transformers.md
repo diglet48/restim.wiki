@@ -30,9 +30,9 @@ The idea is to generate a square waveform (here from 0 to 5V)
 with the pushbutton, measure the voltage response on both sides.
 The input is the low-voltage side, and the output the high-voltage side.
 
-![](/stimbox/images/transformer-test-setup.jpg)
+![](stimbox/images/transformer-test-setup.jpg)
 
-![](/stimbox/images/elma-tt-10w-saturation.png)
+![](stimbox/images/elma-tt-10w-saturation.png)
 
 The winding ratio is the voltage ratio at the start of the pulse (about $37V / 5V = 7.4$). It differs from the datasheet winding ratio of 6.25, a common sight.
 
@@ -49,5 +49,5 @@ High enough to pack a punch, not so high to require bulky parts or be dangerous.
 
 # tests
 
-* [Xicon transformers](xicon-transformers.md)
-* [elma TT IZ1892](elma-tt-iz1982-transformer.md)
+* [Xicon transformers](stimbox/xicon-transformers.md)
+* [elma TT IZ1892](stimbox/elma-tt-iz1982-transformer.md)

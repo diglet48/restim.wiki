@@ -19,7 +19,7 @@ winding ratio: ~5.0, matches datasheet value
 
 saturation: $25000V\mu s$ 
 
-![](/stimbox/images/42TU200-saturation.png)
+![](stimbox/images/42TU200-saturation.png)
 
 ## 42TU400
 
@@ -29,7 +29,7 @@ winding ratio: ~8.0, datasheet says 7.9.
 
 saturation: $34000V\mu s$
 
-![](/stimbox/images/42TU400-saturation.png)
+![](stimbox/images/42TU400-saturation.png)
 
 # 42TL series
 
@@ -46,6 +46,6 @@ but both batches appear to be manufactured to the same specifications.
 
 saturation: $7500V\mu s$
 
-![](/stimbox/images/42TL004-saturation.png)
-![](/stimbox/images/42TL004-saturation-batch2.png)  
+![](stimbox/images/42TL004-saturation.png)
+![](stimbox/images/42TL004-saturation-batch2.png)  
 Two different batches
