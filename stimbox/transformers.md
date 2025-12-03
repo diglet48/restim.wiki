@@ -49,5 +49,5 @@ High enough to pack a punch, not so high to require bulky parts or be dangerous.
 
 # tests
 
-* [Xicon transformers](stimbox/xicon-transformers.md)
-* [elma TT IZ1892](stimbox/elma-tt-iz1982-transformer.md)
+* [Xicon transformers](stimbox/xicon-transformers)
+* [elma TT IZ1892](stimbox/elma-tt-iz1982-transformer)
