@@ -44,5 +44,6 @@ For people interested in the math behind signal generation.
 
 # Hardware stuff
 
+* [[Transformers|transformers]] Measurements on transformers.
 * [[Stimbox measurements|stimbox]]
 * [[Commercial stim hardware|commercial-hardware]]. Some thoughts on the 2B and MK-312, and the way forward...

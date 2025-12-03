@@ -1,9 +1,10 @@
-My stimbox is a [lolol2 design](https://milovana.com/forum/viewtopic.php?t=23302). Parts:
+My stimbox was based on [lolol2 design](https://milovana.com/forum/viewtopic.php?t=23302). It is now retired in favor of FOC-Stim.
 
+Parts:
 - TPA3116d2 stereo transformer. My sample is a chinese clone chip.
 - elma TT IZ1892 transformers
 - 3.9ohm serial resistor
-- 22ohm parallel resistor
+- 22ohm parallel resistor (now removed)
 - 12v PSU
 
 I performed many measurements on this box.

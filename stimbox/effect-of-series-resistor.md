@@ -4,7 +4,7 @@ We're looking at this schematic. The TPA3116 is used as signal generator.
 
 # Carrier frequency dependent effects?
 
-Instead of a 440Ω, we use 2kΩ, we vary the series resistor value.
+Instead of 440Ω, we use 2kΩ, we vary the series resistor value.
 
 ![chart](stimbox/images/carrier-freq-vs-amps-series-resistor.png)
 

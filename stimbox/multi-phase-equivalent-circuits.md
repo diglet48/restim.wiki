@@ -1,3 +1,7 @@
+> [!NOTE]
+> This information is only useful for traditional stereostim boxes,
+> because the FOC-Stim moved to a different output topology.
+
 
 ## Circuit diagrams
 
