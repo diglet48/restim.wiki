@@ -47,5 +47,18 @@ but both batches appear to be manufactured to the same specifications.
 saturation: $7500V\mu s$
 
 ![](stimbox/images/42TL004-saturation.png)
-![](stimbox/images/42TL004-saturation-batch2.png)  
+![](stimbox/images/42TL004-saturation-batch2.png)   
 Two different batches
+
+
+## 42TL004 ebay knockoff
+
+Sold on ebay, not under the xicon name, slightly different specs.
+
+DC resistance: $1.1\Omega$(? not very accurate), $19\Omega$
+
+Winding ratio: 5.0
+
+saturation: $9250V\mu s$
+
+![](stimbox/images/42TL004-ebay-saturation.png)

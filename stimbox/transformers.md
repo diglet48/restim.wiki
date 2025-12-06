@@ -51,3 +51,4 @@ High enough to pack a punch, not so high to require bulky parts or be dangerous.
 
 * [Xicon transformers](xicon-transformers)
 * [elma TT IZ1892](elma-tt-iz1982-transformer)
+* [Block 230v safety transformer](block-230v-transformer)
