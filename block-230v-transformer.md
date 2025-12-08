@@ -1,6 +1,6 @@
 ## Block VB 0.5/2/9
 
-A 230V safety transformer, 
+A 230V safety transformer. 
 The DC resistance is too high for our purposes, 
 this probably is the case for all 230v safety
 transformers to keep copper losses $\frac{230^2}{R}$ low when shorted.
@@ -13,8 +13,8 @@ Winding ratio: 13
 
 Saturation: about $0.65Vs$
 
-![](stimbox/images/block-vb-9v-sauration.png)
-![](stimbox/images/block-vb-9v-ringing.png)
+![](images/transformer/block-vb-9v-sauration.png)
+![](images/transformer/block-vb-9v-ringing.png)
 
 Some interesting ringing, which is to be expected as this product
 was designed for 50/60hz operation.
