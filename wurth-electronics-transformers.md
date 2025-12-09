@@ -4,8 +4,6 @@ marketed as flyback transformers.
 
 # Wurth Elektronik 750311692
 
-A larger version of this thing would maybe be suitable?
-
 DC resistance: $0.325\Omega$, 2x $8.70\Omega$
 
 winding ratio: 5 or 10 with both windings in series.

@@ -1,27 +1,19 @@
-For our purposes, the following transformer specifications are important:
+The ideal transformer for e-stim applications has these specifications:
 
-* isolation rating 
-* frequency response
-* DC resistance
-* winding ratio
-* core saturation
+* Isolation rating of $1500V$ or better.
+* Flat frequency response and low phase shift for frequencies $500Hz$ to $3000Hz$.
+* Low-ish DC resistance around $1 \Omega$ for the driving side.
+* A winding ratio between $1:5$ and $1:15$, the ideal ratio depends on drive circuit characteristics.
+* Saturation between $5,000V\mu s$ and $40,000V\mu s$. Higher values are dangerous.
 
-The isolation spec can usually be found in the datasheet.
+Annoyingly, some of these specifications are rarely mentioned in the datasheets.
 
-The frequency response of audio transformers is usually adequate for e-stim.
+The winding ratio is the square root of the impedance ratio.
 
-The rest of the information is usually omitted. The DC resistance can
-be measured easily enough, but the winding ratio and saturation
-are not so simple.
+# Measuring winding ratio and saturation
 
-
-When reading the spec sheet of transformers, they'll usually give the
-impedance. This is not the transformer impedance, but rather
-the use case the transformer was designed for. The winding ratio
-is the square root of the impedance ratio.
-For our purposes the advertised impedance is quite useless.
-
-# Test setup for winding ratio and saturation
+A simple test to figure out the winding ratio and saturation
+for your specific transformer.
 
 Requires an oscilloscope and a few basic components, 
 a voltage source, capacitor and pushbutton.
@@ -34,23 +26,51 @@ The input is the low-voltage side, and the output the high-voltage side.
 
 ![](images/transformer/elma-tt-10w-saturation.png)
 
-The winding ratio is the voltage ratio at the start of the pulse (about $37V / 5V = 7.4$). It differs from the datasheet winding ratio of 6.25, a common sight.
+The winding ratio is the voltage ratio at the start of the pulse
+(about $37V / 5V = 7.4$). 
+It differs from the datasheet winding ratio of 6.25, a common sight.
 
-The saturation is the area under the yellow curve, about $0.25 Vs$ (volt-seconds), just count the number of squares. 
+The saturation is the area under the yellow curve, about $0.25 Vs$ (volt-seconds), 
+just count the number of squares. 
 It scales by the cross-section of the core and (linearly) by the number of windings.
 
+# Estimate sturation from datasheet
 
-For typical e-stim applications, a winding ratio between 5 and 15 is used,
-the ideal ratio depends on the drive circuit characteristics.
-A lower ratio is usually more efficient, but requires higher driver voltages.
+The saturation (volt-seconds) can be estimated from the inductance and saturation current. 
+Recall the basic RL-circuit squation.
 
-Typical saturation for well-designed boxes is around $5000V\mu s$ to $30000V\mu s$.
-High enough to pack a punch, not so high to require bulky parts or be dangerous.
+$I(t) = \frac{V}{R} (1 - e^{-\frac{R}{L} t})$
+
+The transformer reaches saturation at time:
+
+$t = -\frac{L}{R} \ln({1 - \frac{I*R}{V}})$
+
+We want to know $volt*seconds$, so multiply both sides by $V$
+
+$Vt = -V\frac{L}{R} \ln({1 - \frac{I*R}{V}})$
+
+If we select $V \rightarrow \infty$, we simply get:
+
+$Vt = LI$
+
+The inductance scales with the $\text{windings}^2$,
+and saturation current with $\frac{1}{\text{windings}}$, so to maximize
+$\text{volt}*\text{seconds}$, we want lots of windings.
+
+# Power supply transformers
+
+Many readily-available transformers are created for switch-mode power supplies.
+These operate at a voltage of $230V$ and typical switching frequency of $200kHz$.
+
+With 50% duty cycle, it follows that volt-seconds is $230V/200kHz*50\% = 575V\mu s$.
+Not nearly enough for our purposes.
 
 # tests
 
-* [Xicon transformers](xicon-transformers)
-* [elma TT IZ1892](elma-tt-iz1982-transformer)
+* [Xicon transformers](xicon-transformers). The only suitable option.
+* [elma TT IZ1892](elma-tt-iz1982-transformer). A large audio transformer, commonly used in stereostim devices.
+
+Assortment of 230v transformers:
 * [Block 230v safety transformer](block-230v-transformer)
 * [Wurth electronics transformers](wurth-electronics-transformers)
 * [Bourns transformers](bourns-transformers)

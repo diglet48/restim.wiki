@@ -36,5 +36,5 @@ Winding ratio: 7.4 and 30
 
 Saturation: $0.25Vs$ and $1Vs$
 
-![16Ω to 10W](stimbox/images/elma-tt-10w-saturation.png)
-![16Ω to 0.625W](stimbox/images/elma-tt-0.625w-saturation.png)
+![16Ω to 10W](images/transformers/elma-tt-10w-saturation.png)
+![16Ω to 0.625W](images/transformers/elma-tt-0.625w-saturation.png)
