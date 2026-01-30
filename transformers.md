@@ -53,7 +53,7 @@ If we select $V \rightarrow \infty$, we simply get:
 
 $Vt = LI$
 
-The inductance scales with the $\text{windings}^2$,
+The inductance scales with the $\text{windings}^{2}$,
 and saturation current with $\frac{1}{\text{windings}}$, so to maximize
 $\text{volt}*\text{seconds}$, we want lots of windings.
 
@@ -62,7 +62,7 @@ $\text{volt}*\text{seconds}$, we want lots of windings.
 Many readily-available transformers are created for switch-mode power supplies.
 These operate at a voltage of $230V$ and typical switching frequency of $200kHz$.
 
-With 50% duty cycle, it follows that volt-seconds is $230V/200kHz*50\% = 575V\mu s$.
+With 50% duty cycle, it follows that volt-seconds is $\frac{230V}{200kHz} * 50\% = 575V\mu s$.
 Not nearly enough for our purposes.
 
 # tests
