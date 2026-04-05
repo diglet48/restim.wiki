@@ -35,6 +35,14 @@ For nerds like me.
 
 TODO: electrode placement.
 
+# Edging sensors
+
+Ongoing research into edging algorithms.
+
+* [[sensors|edging-sensors]] Overview of various biofeedback sensors.
+* [[literature|edging-literature]] What can we learn from literature about sensor readings?
+* [[sensor data|edging-sensor-data]] Data I collected with cheap sensors.
+
 # Software
 
 For people interested in the math behind signal generation.
