@@ -75,7 +75,7 @@ This matches the data from Gerstenberg 1990.
 It looks like the correlation between EMG readings and butt pressure
 is poor, I will show later that it's actually quite good.
 
-# Direct comparision when EMG locations
+# Direct comparison between EMG locations
 
 A direct comparison can be made by looking at the raw EMG waveforms with
 different probe locations (three different traces).
@@ -84,6 +84,9 @@ different probe locations (three different traces).
 
 The data indicates the sphincter muscles don't contribute much to the
 rhythmic contractions. Their amplitude is far below max voluntary contractions.
+
+You can't see it on this graph, but probe EMG data slightly leads the
+contractions, and BCM EMG data slightly lags.
 
 # Longer traces
 
