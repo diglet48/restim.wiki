@@ -75,6 +75,16 @@ This matches the data from Gerstenberg 1990.
 It looks like the correlation between EMG readings and butt pressure
 is poor, I will show later that it's actually quite good.
 
+# Direct comparision when EMG locations
+
+A direct comparison can be made by looking at the raw EMG waveforms with
+different probe locations (three different traces).
+
+![](images/emg-data-7.png)
+
+The data indicates the sphincter muscles don't contribute much to the
+rhythmic contractions. Their amplitude is far below max voluntary contractions.
+
 # Longer traces
 
 Data collected with anuform probe with side-to-side contacts.
@@ -138,6 +148,8 @@ During orgasm:
 * Forced relaxation of anal sphincters and BCM.
 * Strong contraction of ICM muscles, increase in girth for about 2-4 seconds.
 * After ICM muscle relaxes, rhythmic contractions start.
+* Amplitude of BCM contractions is higher than max voluntary contraction.
+* Amplitude of anal sphincter contractions is medium.
 
 A simple algorithm that uses girth as a proxy for arousal is implemented
 in Restim.
