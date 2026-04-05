@@ -52,4 +52,5 @@ Needs research. Could be used for girth measurement.
 
 # references:
 
-Shafik 1995: response of the urethral and intracorporeal pressures to cavernosus muscle stimulation: role of the muscles in erection and ejaculation
+Shafik 1995: response of the urethral and intracorporeal pressures to cavernosus muscle stimulation: role of the muscles in erection and ejaculation  
+Bohlen 1979: An Anal Probe for Monitoring Vascular and Muscular Events During Sexual Response
