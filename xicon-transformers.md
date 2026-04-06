@@ -37,9 +37,9 @@ about 15mm wide. Used in various 312 clones, FOC-Stim V4 and zc95
 
 ## 42TL004
 
-DC resistance: $0.9\Omega$, $11.75\Omega$
+DC resistance: $0.99\Omega \pm 0.01\Omega$, $12\Omega \pm 0.5\Omega$
 
-winding ratio: 5.6. 
+winding ratio: $5.56 \pm 0.01$. 
 The datasheet says 5.0 and 6.66, I tested 2 batches. 
 No idea why the datasheet isn't self-consistent, 
 but both batches appear to be manufactured to the same specifications.
@@ -49,6 +49,17 @@ saturation: $7500V\mu s$
 ![](images/transformer/42TL004-saturation.png)
 ![](images/transformer/42TL004-saturation-batch2.png)   
 Two different batches
+
+## 42TL001
+
+The low-voltage side appears to be exactly the same as the 42TL004,
+magnetizing impedance is extremely similar. It just has more windings
+on the high-voltage side (with thinner wire).
+
+DC resistance: $1.00\Omega \pm 0.01\Omega$, $35\Omega$
+
+winding ratio: not tested
+saturation: not tested
 
 
 ## 42TL004 ebay knockoff

@@ -1,67 +1,56 @@
-To use the tricks described here you need hardware capable of generating pulses on both 
-channels with identical phase. Most pulse-based devices cannot do this.
+When operating a device with a single channel, current flows
+directly between two electrodes. 
+The intensity ratio between two electrode can only be controlled
+by making electrode smaller or larger.
 
-### Precise position control
+When adding a third electrode, we create what is called a three-phase
+configuration. Careful signal generation allows for adjusting the
+intensity ratio between electrode without adjusting their size.
 
-We will look at a simple model of a hexagonal body with three flat electrodes.
 
-![overview ](images/hexagonal_body/schematic.svg)
+The definition of three-phase has led to much confusion. While all
+devices with two channels can be wired in three-phase, and thus
+could be considered three-phase capable. Some devices can only
+generate a small subset of available sensations. Those can, 
+in my opinion, not be called true three-phase.
 
-When sending a pulse on the left channel, current flows between the neutral and left pad.
+<br>
 
-![left channel pulse](images/hexagonal_body/left_channel.svg)
+Below is a series of signals that demonstrate fading in/out
+a single electrode. 
+The numbers are understood as the amplitude of the waveform.
 
-There are multiple current paths. Most current will flow along the path with the least
-resistance. This will result in hot spots, in this case concentrated along the corners
-of the pad. 
+![](images/threephase-1.png)
 
-![left channel pulse, annotated](images/hexagonal_body/left_channel_2.svg)
+Below are some signals that demonstrate focussing a 
+particular electrode.
 
-But if we send a pulse on the left and the right channel at the same time, the current
-density on the top pad becomes more uniform.
+![](images/threephase-2.png)
 
-![center channel pulse](images/hexagonal_body/left_channel_3.svg)
+Finally, some signals that demonstrate smooth rotation.
+A reasonable approximation can be made interpolating rows 1 to 6,
+but it doesn't feel quite the same as 'analogue' rotation.
 
-By playing around with this effect the sensation can be moved around much more 
-precisely than is possible on devices without overlapping pulses.
+![](images/threephase-3.png)
 
-I implemented a special mode in Restim to disable these tricks for a
-side-to-side comparison, the improvement was evident.
+The coyote is only capable of generating row 1 and 2. 
+For best effect connect the neutral to the least sensitive electrode.
 
-### Pulse-based devices
+The NeoDK (4-triac version) in three-phase mode is capable of generating 
+rows up to 5, assuming the skin resistance of all electrodes matches.
 
-Restim uses an advanced signal generation algorithm to generate a moving sensation. 
-This algorithm only works with sine-wave signals. 
-We believe a pulsetrain of sufficiently complicated monophasic pulses might 
-be able to imitate the sensations from a threephase setup.
-However, this needs more research.
+Stereostim and FOC devices are capable of generating all 9 rows.
+Even if the skin resistance and nerve sensitivity differs.
+Practical use requires that the difference in electrode sensitivity
+is less than a factor of 2. 
 
-### Differences in sensitivity
 
-In most cases we won't have a perfectly hexagonal body, with pads of identical size, attached
-to three positions with the same nerve sensitivity. 
+# Four-phase
 
-Let's suppose that the nerves at electrode 'L' are much less sensitive than at the other pads. 
-Like before we will send a pulse on the left channel:
-
-![blah](images/hexagonal_body/left_channel.svg)
-
-See the problem here? If the nerve sensitivity at the left pad is low, then we will 
-reach the pain threshold at the neutral pad before we will feel strong sensations 
-on the left pad.
-
-The solution is again to send pulses on both channels at the same time. 
-With three electrodes, the maximum difference in nerve sensitivity that can be
-overcome is 1:2. With four electrodes, 1:3, etc.
-
-Electrode size is also a factor.
-
-### Calibration
-
-Differences in electrode placement and nerve sensitivity make scripting very difficult.
-Restim uses a calibration process to correct for these difficulties, 
-when writing scripts for Restim you can assume each pad has identical 
-area and nerve sensitivity.
+The concept can be extended to four electrodes, demonstrated by
+NeoStim family and FOC-Stim V4. This greatly expands the range of
+sensations. The FOC-Stim V4 is capable of generating all
+possible current paths between 4 electrodes.
 
 
 # Additional reading

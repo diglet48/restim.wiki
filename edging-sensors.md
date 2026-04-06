@@ -18,6 +18,10 @@ Two main design approaches exist, the inflatable buttplug type and the coiled tu
 inflatable buttplug type: https://github.com/diglet48/toy-designs/tree/main/inflatable%20buttplug%20pressure%20sensor  
 coiled tube type: https://github.com/diglet48/toy-designs/tree/main/large%20flo%20pressure%20sensor
 
+The main problem with pressure-based sensor is that they leak.
+Due to the permeability of the tubing, the coiled tube type leaks
+at a rate that makes it unsuitable for play.
+
 # Girth sensor
 
 A girth sensor measures penile diameter / circumference.
@@ -32,8 +36,8 @@ diglet developed a non-intrusive sensor: https://github.com/diglet48/toy-designs
 EMG, or electromyography, is a technique for measuring muscle activity
 by observing their electrical activity. 
 
-They can be combined with metal buttplugs or sticky pads.
-With metal buttplugs, the main muscles that are measures are the
+Normal metal buttplugs or sticky pads can be used as electrodes.
+With metal buttplugs, the main muscles that are measured are the
 internal and/or external anal sphincter. 
 With sticky pads, the bulbospongiosus muscle can be measured.
 Literature generally utilizes needle electrodes for precise targeting.
