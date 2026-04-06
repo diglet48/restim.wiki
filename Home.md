@@ -27,7 +27,7 @@ For nerds like me.
 * [[Nerve activation|nerve-activation]] how does electricity activate nerves? What is the relationship between signal intensity, pulse width (or carrier frequency) and amplitude? Should we use monophasic or biphasic pulses? How do we bias the signal towards targeting a specific nerve type?
 * [[Pulse rate|pulse-rate]] We generated an action-potential, great! How often should the stimulus be repeated?
 * [[Skin resistance|skin-resistance]] How high is skin resistance? It turns out the answer depends on many factors.
-* [[Threephase effects|threephase-effects]] What are threephase effects? What can we do with N signal generators that we can't do with one? Can we fake threephase effects on hardware with only one signal generator?
+* [[Threephase effects|threephase-effects]] What is threephase? What about N-phase?
 * [[Volume ramp|volume-ramp]] When turning up the power there are onset effects, how should these be handled?
 * [[E-stim safety|estim-safety]] Highly technical information on damage mechanisms.
 * [[Dorsal nerve|dorsal-nerve]] Some electrode placements generate a sharp pain that's not near the stimulating electrodes, why is that?

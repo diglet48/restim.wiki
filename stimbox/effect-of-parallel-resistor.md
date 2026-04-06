@@ -1,7 +1,7 @@
 We compare these two schematics. The TPA3116 is used as signal generator.
 
 | ![simple schematic](stimbox/images/simplified-schematic.png) | ![circuit with parallel resistor](stimbox/images/schematic-with-parallel-resistor.png) |
-|------------------------------------------------------|--------------------------------------------------------------------------------|
+|--------------------------------------------------------------|----------------------------------------------------------------------------------------|
 
 # Carrier frequency dependent effects?
 
