@@ -1,7 +1,7 @@
 When operating a device with a single channel, current flows
 directly between two electrodes. 
 The intensity ratio between two electrode can only be controlled
-by making electrode smaller or larger.
+by making electrodes smaller or larger.
 
 When adding a third electrode, we create what is called a three-phase
 configuration. Careful signal generation allows for adjusting the
@@ -18,7 +18,7 @@ in my opinion, not be called true three-phase.
 
 Below is a series of signals that demonstrate fading in/out
 a single electrode. 
-The numbers are understood as the amplitude of the waveform.
+The numbers are best understood as the amplitude of the waveform.
 
 ![](images/threephase-1.png)
 

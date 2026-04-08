@@ -28,8 +28,9 @@ Top pane is the girth sensor. Bottom pane is pressure with inflatable buttplug.
 ![](images/as5311-data-4.png)
 
 Observations:
-* During orgasm start, the pressure drops suddenly about 2 seconds before the girth drops.
-This corresponds with the relaxation of the Bulbospongiosus muscle observed by Gerstenberg 1990.
+* At the start of the orgasm, the butt pressure drops significantly. There is a peak
+in the girth data, which falls about 2 seconds after the butt pressure drops.
+* This matches the data from Gerstenberg 1990.
 * The average pressure is almost constant for 50 seconds before orgasm. This suggests that
 pressure readings give no information on closeness to orgasm.
 * The amplitude of the rhythmic contractions generally is quite low compared to max voluntary contraction.
@@ -117,9 +118,9 @@ The duration of the 'on time' maxes out at about 2 minutes, but is usually short
 After this 'on time', there is an 'off time', a period of 1 minute is fairly typical.
 During this time, involuntary clenching does not occur but orgasm is still possible.
 
-This explains why it is possible for the butt activity to drop 10-20 seconds
-before orgasm, instead of the usual 2 second delay.
-
+In most traces the butt pressure drops 2-3 seconds before girth drops.
+But in some traces, the gap is 10-20 seconds. 
+I believe this occurs when orgasm is initiated during the 'off time'.
 
 # Correlation between bulbospongiosus muscle and pressure
 
