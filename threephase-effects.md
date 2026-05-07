@@ -34,7 +34,8 @@ but it doesn't feel quite the same as 'analogue' rotation.
 ![](images/threephase-3.png)
 
 The coyote is only capable of generating row 1 and 2. 
-For best effect connect the neutral to the least sensitive electrode.
+Complete reproduction of row 1 requires the neutral electrode 
+to be less sensitive than the left. Similarly for row 2.
 
 The NeoDK (4-triac version) in three-phase mode is capable of generating 
 rows up to 5, assuming the skin resistance of all electrodes matches.
@@ -52,6 +53,15 @@ NeoStim family and FOC-Stim V4. This greatly expands the range of
 sensations. The FOC-Stim V4 is capable of generating all
 possible current paths between 4 electrodes.
 
+# Pulse-based vs sinusoidal
+
+It is a mathematical fact that some of the sensations can only be generated
+in one shot with sinusoidal signals. A pulse-based device has to combine
+multiple pulses to approximate the desired nerve activation. 
+
+Because current generations of pulse-based device insert significant 
+deadtime between pulses, these sensations are only approximately possible.
+How approximate exactly, is an open question.
 
 # Additional reading
 
