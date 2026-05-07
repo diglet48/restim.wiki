@@ -35,7 +35,7 @@ but it doesn't feel quite the same as 'analogue' rotation.
 
 The coyote is only capable of generating row 1 and 2. 
 Complete reproduction of row 1 requires the neutral electrode 
-to be less sensitive than the left. Similarly for row 2.
+to be less sensitive than the right. Similarly for row 2.
 
 The NeoDK (4-triac version) in three-phase mode is capable of generating 
 rows up to 5, assuming the skin resistance of all electrodes matches.
