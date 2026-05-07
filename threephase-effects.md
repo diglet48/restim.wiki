@@ -2,6 +2,8 @@ When operating a device with a single channel, current flows
 directly between two electrodes. 
 The intensity ratio between two electrode can only be controlled
 by making electrodes smaller or larger.
+The sensation is usually unbalanced, one of two electrodes on the
+channel dominates the sensation.
 
 When adding a third electrode, we create what is called a three-phase
 configuration. Careful signal generation allows for adjusting the
@@ -33,18 +35,17 @@ but it doesn't feel quite the same as 'analogue' rotation.
 
 ![](images/threephase-3.png)
 
-The coyote is only capable of generating row 1 and 2. 
-Complete reproduction of row 1 requires the neutral electrode 
-to be less sensitive than the right. Similarly for row 2.
+The coyote is only capable of generating row 1 and 2.
 
 The NeoDK (4-triac version) in three-phase mode is capable of generating 
-rows up to 5, assuming the skin resistance of all electrodes matches.
+rows up to 5.
 
 Stereostim and FOC devices are capable of generating all 9 rows.
-Even if the skin resistance and nerve sensitivity differs.
-Practical use requires that the difference in electrode sensitivity
-is less than a factor of 2. 
 
+Skin resistance and nerve sensitivity also plays a role. 
+The coyote and NeoDK can only generate their rows fully with
+very specific combinations of skin resistance and nerve sensitivity.
+Stereostim and FOC devices can generate all rows fully under most conditions.
 
 # Four-phase
 
@@ -60,8 +61,8 @@ in one shot with sinusoidal signals. A pulse-based device has to combine
 multiple pulses to approximate the desired nerve activation. 
 
 Because current generations of pulse-based device insert significant 
-deadtime between pulses, these sensations are only approximately possible.
-How approximate exactly, is an open question.
+deadtime between pulses, reproduction on that hardware is only 
+approximately possible. How approximate exactly, is an open question.
 
 # Additional reading
 
