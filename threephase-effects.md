@@ -20,7 +20,9 @@ in my opinion, not be called true three-phase.
 
 Below is a series of signals that demonstrate fading in/out
 a single electrode. 
-The numbers are best understood as the amplitude of the waveform.
+The numbers are best understood as the amplitude of the waveform
+at the specific electrode. 
+For simplicity, we ignore path-dependencies.
 
 ![](images/threephase-1.png)
 
