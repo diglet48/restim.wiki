@@ -30,8 +30,13 @@ For nerds like me.
 * [[Threephase effects|threephase-effects]] What is threephase? What about N-phase?
 * [[Volume ramp|volume-ramp]] When turning up the power there are onset effects, how should these be handled?
 * [[E-stim safety|estim-safety]] Highly technical information on damage mechanisms.
+
+# Electrodes
+
+* [[Conductive rubber|conductive-rubber]], properties of.
+* [[Sticky pads|sticky-pads]], properties of.
+* [[Electrode design|electrode-design]] Stinging, how to reduce it with smart electrode construction.
 * [[Dorsal nerve|dorsal-nerve]] Some electrode placements generate a sharp pain that's not near the stimulating electrodes, why is that?
-* [[Sticky pads|sticky-pads]] Some data on sticky pad construction. 
 
 TODO: electrode placement.
 

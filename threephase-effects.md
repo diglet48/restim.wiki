@@ -39,6 +39,10 @@ but it doesn't feel quite the same as 'analogue' rotation.
 
 The coyote is only capable of generating row 1 and 2.
 
+The 312 family generates variations of row 1 and 2 in phase1 mode.
+Audio 3 mode is capable of generating rows 1, 2, 4 and 7. 
+Audio 3 mode combined with serial commands can generate all rows [source](https://discord.com/channels/720377642813095956/869605382312583168/1504495217821089985).
+
 The NeoDK (4-triac version) in three-phase mode is capable of generating 
 rows up to 5.
 
@@ -47,7 +51,7 @@ Stereostim and FOC devices are capable of generating all 9 rows.
 Skin resistance and nerve sensitivity also plays a role. 
 The coyote and NeoDK can only generate their rows fully with
 very specific combinations of skin resistance and nerve sensitivity.
-Stereostim and FOC devices can generate all rows fully under most conditions.
+Stereostim, FOC and 312 devices can generate their rows under most conditions.
 
 # Four-phase
 

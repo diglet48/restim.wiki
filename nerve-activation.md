@@ -130,8 +130,10 @@ If we assume finger stimulation, doubling the area requires $2^\frac{1}{6} = 12\
 more charge for the same signal intensity. In other words, $44\\%$ lower current density.
 This suggests that current or charge is a better measure of signal intensity than current density.
 
-Due to the relatively weak relationship between area and signal intensity, 
-you don't need to match the size of your electrodes.
+In one test on genitals, I found a value of 1/2.5. Back of the envelope calculations show
+that three-phase effects become problematic once electrodes differ in contact area by more
+than a factor of 3 or 4. Assuming similar geometry and nerve density, a round electrode will
+behave differently than a square one.
 
 # Magnitude scaling
 
